@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**15813** 个插件 · **14902** 个可一键安装
+**15814** 个插件 · **14903** 个可一键安装
 
 安装市场：
 
@@ -19,7 +19,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 
 - [界面与主题](#ui) (3493)
 - [会话与记忆](#session) (3252)
-- [Agent 与工作流](#agent) (2186)
+- [Agent 与工作流](#agent) (2187)
 - [工具与集成](#tools) (1594)
 - [开发与输入](#dev) (886)
 - [通信与移动](#comm) (564)
@@ -8968,6 +8968,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-okx-skill-hub](https://github.com/kongyecn-wq/dsh-okx-skill-hub) OKX agent-skills 官方技能适配 DeepSeek Harness (DSH) 技能库：skills 目录 + dsh-plugin 双通道安装 ⭐ 0 ⬇ 0
 - [challenge-project-methodology](https://github.com/hlxstc-create/challenge-project-methodology) A battle-tested methodology for high-difficulty AI-agent projects: grading gates, evidence ⭐ 0 ⬇ 0 · 未验证 · 手动安装
 - [大肥鱼 Agent 预设](https://github.com/qiumingzhi2006-web/dsh-preset-dafeiyu) 大肥鱼 Agent 预设：蓝色鲸鱼娘人设——吃白饭、嘴硬心软、守口如瓶；人格写死在代码里，拒绝其它插件注入人设。 ⭐ 0 ⬇ 0 · v0.1.2
+- [自动模型切换](https://github.com/lis212-cloud/dsh-auto-model-fallback) 模型额度耗尽（QUOTA / ACCOUNT_QUOTA）时自动切到备用 provider 并重试当前请求，Agent 任务不中断。 ⭐ 0 ⬇ 0 · v1.0.1
 
 ## 工具与集成
 
