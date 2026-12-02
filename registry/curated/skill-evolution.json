@@ -1,0 +1,24 @@
+{
+  "id": "skill-evolution",
+  "name": "DSH 进化 (dsh-evolution)",
+  "type": "bundle",
+  "repo": "veritaswiki/dsh-evolution",
+  "spec": "https://github.com/veritaswiki/dsh-evolution/releases/download/v0.2.0/dsh-evolution.tgz",
+  "description": "DSH 闭环技能自进化：回合后复盘并蒸馏技能草稿，四道代码级闸门、SHA-256 账本与单条回滚、Tidy 分组与手机 PWA。",
+  "license": "MIT",
+  "author": {
+    "name": "veritaswiki",
+    "url": "https://github.com/veritaswiki"
+  },
+  "version": "v0.2.0",
+  "longDescription": "DSH 进化给 DeepSeek Harness 补上技能写回闭环：每回合结束后只读复盘会话，把可复用经验蒸馏成 SKILL.md 草稿，经命名、frontmatter、禁用内容、体积与路径四道代码级闸门校验后，等待你采纳或驳回；默认只写 ~/.dsh/skills/.staging，不碰正式技能库。每次创建、补丁、批示、采纳、合并与归档都记入 .evolution_ledger.jsonl，文件内容按 SHA-256 去重存入 .evolution_backups/blobs，支持按单条回滚。草稿在桌面工作台和 /dsh-evolution/mobile 手机 PWA 中按 Tidy 分组审阅，可一键采纳、补充批示或恢复已驳回草稿。插件默认关闭，开启前会说明模型费用与会话摘录范围。",
+  "tags": [
+    "skills",
+    "self-evolution",
+    "review",
+    "ledger",
+    "pwa",
+    "workflow"
+  ],
+  "category": "skills"
+}
