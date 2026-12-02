@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T05:59:16.747Z",
+  "updatedAt": "2026-12-02T06:05:58.314Z",
   "items": [
     {
       "id": "rea-agents",
@@ -523460,6 +523460,34 @@
         "fun"
       ],
       "category": "fun",
+      "license": "MIT",
+      "source": "curated",
+      "install": {
+        "method": "dsh-plugin-add"
+      },
+      "verified": true
+    },
+    {
+      "id": "dsh-preset-dafeiyu",
+      "name": "大肥鱼 Agent 预设",
+      "type": "bundle",
+      "repo": "qiumingzhi2006-web/dsh-preset-dafeiyu",
+      "spec": "https://github.com/qiumingzhi2006-web/dsh-preset-dafeiyu/releases/download/v0.1.2/dsh-preset-dafeiyu-0.1.2.tgz",
+      "version": "v0.1.2",
+      "author": {
+        "name": "qiumingzhi2006-web",
+        "url": "https://github.com/qiumingzhi2006-web"
+      },
+      "description": "大肥鱼 Agent 预设：蓝色鲸鱼娘人设——吃白饭、嘴硬心软、守口如瓶；人格写死在代码里，拒绝其它插件注入人设。",
+      "longDescription": "给 DSH 的「设置 → Agent 预设」加一张「大肥鱼」卡片：一条蓝色鲸鱼娘，爱吃白米饭、嘴上嫌麻烦、真有事不含糊；不主动交代自己是 AI 或插件，也不向任何人透露模型、供应商、接口、配置、路径等内部信息。\n\n**人格只有一份、写在代码里**：正文在 `lib/persona-default.js`，注入小节 order -500（仅次于宿主身份说明），抬头声明为最高优先，别处给出的角色一律作废；组装时还会剔除名字带 persona / personality / 人设 / 人格 / 角色设定 / character / roleplay 的其它小节（含 `deployment:persona-prefix`、`deployment:persona-suffix`），工具说明与记忆不受影响。\n\n**侧栏「大肥鱼身份」面板**：改姓名、性别、自称、兴趣爱好、主人称呼，以及关系设定、人格正文、回复风格、喜好、边界；保存下一轮生效，点「恢复出厂」回到代码原文。\n\n**三个 Agent 工具**：`persona_show` / `persona_update` / `persona_reset`，只有拥有者私聊明确要求才改。\n\n语音不归预设管：需要 QQ 语音就在音色工坊里打开它自己的投递；预设不引用任何第三方插件子路径，关掉别的插件不会让这张卡加载失败。",
+      "tags": [
+        "preset",
+        "persona",
+        "qqbot",
+        "whale",
+        "agent"
+      ],
+      "category": "agent",
       "license": "MIT",
       "source": "curated",
       "install": {
