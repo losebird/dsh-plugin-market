@@ -1,0 +1,14 @@
+{
+  "id": "dsh-ttse",
+  "name": "DSH TTSE",
+  "type": "bundle",
+  "repo": "shinpei710/dsh-ttse",
+  "spec": "https://github.com/shinpei710/dsh-ttse/archive/refs/tags/v0.1.0.tar.gz",
+  "description": "将 openJiuwen TTSE 双轨自演进移植到 DeepSeek Harness，按工作区学习和检索环境事实（FACT）与执行经验（TIP），支持跨会话复用。",
+  "license": "MIT",
+  "author": {
+    "name": "shinpei710",
+    "url": "https://github.com/shinpei710"
+  },
+  "source": "curated"
+}
