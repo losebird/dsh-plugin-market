@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**15809** 个插件 · **14898** 个可一键安装
+**15812** 个插件 · **14901** 个可一键安装
 
 安装市场：
 
@@ -18,15 +18,15 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 ## 目录
 
 - [界面与主题](#ui) (3493)
-- [会话与记忆](#session) (3251)
+- [会话与记忆](#session) (3252)
 - [Agent 与工作流](#agent) (2185)
-- [工具与集成](#tools) (1593)
+- [工具与集成](#tools) (1594)
 - [开发与输入](#dev) (886)
 - [通信与移动](#comm) (564)
 - [安全与权限](#auth) (738)
 - [技能与扩展](#skills) (340)
 - [市场与发现](#market) (965)
-- [趣味与个性](#fun) (206)
+- [趣味与个性](#fun) (207)
 - [其他](#other) (1588)
 
 ## 界面与主题
@@ -6778,6 +6778,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-provider-balance](https://github.com/aka-danielZhang/dsh-provider-balance) DSH out-of-tree plugin: provider quota readout beside the composer context meter (zai GLM  ⭐ 0 ⬇ 0 · 未验证 · 手动安装 · v0.2.0
 - [dsh-plugin-safety](https://github.com/Seryta/dsh-plugin-safety) DSH 插件健康告警：预检失败自动禁用后页面持久弹窗；出现不可用插件告警即自动创建 headless 修复会话，叉掉前刷新/重开页面告警都在 ⭐ 0 ⬇ 0
 - [dsh-qqbot](https://github.com/belowthetree/dsh-qqbot) QQ official bot bridge for DeepSeek Harness: /qqbot command, bound-session routing, QQ-sid ⭐ 0 ⬇ 0 · 未验证
+- [数字中枢](https://github.com/qiumingzhi2006-web/dsh-digital-hub) 数字中枢：六层分级记忆 + 情绪追踪 + 技能目录，永久与遗忘双轨，按需注入上下文；1.1.0 起支持会话级「静默模式」（不写记忆但照常压缩）。 ⭐ 0 ⬇ 0 · v1.1.0
 
 ## Agent 与工作流
 
@@ -10562,6 +10563,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-plugin-browser-use](https://github.com/coderdailyone/dsh-plugin-browser-use) Browser-automation tools for DeepSeek Harness (dsh): Chromium via playwright-core behind a ⭐ 0 ⬇ 0
 - [dsh-app-launcher](https://github.com/Alvin-Somedo/dsh-app-launcher) Open the DSH Web GUI in a dedicated browser app window; closing the window shuts down DSH  ⭐ 0 ⬇ 0
 - [dsh-show-diff](https://github.com/kaiarvin/dsh-show-diff) Expanded color-coded diff tool cards for the edit/write tools ⭐ 0 ⬇ 0 · 未验证 · 手动安装 · v0.1.0
+- [机器人耳朵](https://github.com/qiumingzhi2006-web/dsh-robot-ear) 给 DSH 装一对耳朵：把视频或音频源（抖音 m3u8 直链、mp4、本地文件）喂进来，用 ffmpeg 抽出音轨，再用本地 Whisper 模型或任意 OpenAI 兼容接口转成 ⭐ 0 ⬇ 0 · v0.1.1
 
 ## 开发与输入
 
@@ -14279,6 +14281,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-casual-conversation](https://github.com/QiJi-2001/dsh-casual-conversation)  ⭐ 0 ⬇ 0 · 未验证 · 手动安装
 - [whale-girl-desktop](https://github.com/DeeJ6126/whale-girl-desktop) Desktop companion pet for DeepSeek Harness (whale-girl), driven by the /whale-girl externa ⭐ 0 ⬇ 0 · 未验证 · 手动安装
 - [dsh-pet](https://github.com/npc-dao/dsh-pet) DSH Web pet with a bundled default and Codex-compatible imports ⭐ 0 ⬇ 0 · 未验证 · 手动安装
+- [刷抖音](https://github.com/qiumingzhi2006-web/shua-douyin) 用小号在本地 Edge 窗口里读抖音推荐流，挑一条没刷过的视频写一句感想并记录结果；点赞、收藏、评论默认关闭，活跃时段、每日上限与最小间隔都可配置。 ⭐ 0 ⬇ 0 · v0.1.2
 
 ## 其他
 
