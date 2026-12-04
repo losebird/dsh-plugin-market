@@ -1,0 +1,16 @@
+{
+  "id": "dsh-qdrant",
+  "name": "dsh-qdrant",
+  "type": "bundle",
+  "repo": "3546514206/dsh-qdrant",
+  "spec": "@setsunayang/dsh-qdrant",
+  "description": "Qdrant vector database client in DSH: collections, vector search and a streaming 3D galaxy nebula view.",
+  "longDescription": "DSH 里的 Qdrant 向量数据库客户端：集合管理、向量搜索，以及流式渲染的 3D 星系星云视图。",
+  "category": "tools",
+  "license": "MIT",
+  "author": {
+    "name": "setsunayang",
+    "url": "https://github.com/3546514206"
+  },
+  "source": "curated"
+}
