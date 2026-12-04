@@ -1,0 +1,24 @@
+{
+    "id":  "dsh-project-todo-list",
+    "name":  "Project Todo List",
+    "type":  "bundle",
+    "repo":  "huanglihome1996-rgb/dsh-project-todo-list",
+    "spec":  "https://github.com/huanglihome1996-rgb/dsh-project-todo-list/releases/download/v1.2.0/dsh-project-todo-list-1.2.0.tgz",
+    "description":  "AI-ranked personal project todos in a new-session panel. After each normally completed turn with a linked open todo, text from the latest 12 session messages is sent to the configured AI model to check completion.",
+    "license":  "MIT",
+    "author":  {
+                   "name":  "huanglihome1996-rgb",
+                   "url":  "https://github.com/huanglihome1996-rgb"
+               },
+    "version":  "v1.2.0",
+    "longDescription":  "AI combines default-branch project documentation and GitHub issues to identify concrete next actions belonging to the current user, distinguish delivered work from remaining gaps, and rank tasks by priority and rough effort. It shows a compact list only in a selected project workspace\u0027s new session, lets the user insert an execution prompt without sending it, keeps task status and session associations local to DSH, and never changes project files or GitHub issues automatically. Requires DSH 0.2.2-rc.1 and Node.js 22 or newer. GitHub issue enrichment is optional and falls back to local project documentation. Privacy and model usage: after each normally completed conversation turn, if the session has linked open todos, the plugin makes an additional call to the configured AI model (the DSH default model unless provider/model are specified). It takes the latest 12 session messages, retains user/assistant text only (up to 3500 characters per message), and sends that text together with the todo title, source, ownership evidence and action evidence to assess completion. Tool and image blocks are not sent. Serialized payloads over 22000 UTF-8 bytes are skipped. External model providers receive this content off-device, and additional model charges may apply. No such completion call is made without linked open todos. Task candidate/document text is also sent to the model for ownership and priority analysis. Local storage of todo state does not mean model processing stays on-device.",
+    "tags":  [
+                 "project",
+                 "todo",
+                 "productivity",
+                 "github-issues",
+                 "workspace",
+                 "session"
+             ],
+    "category":  "tools"
+}
