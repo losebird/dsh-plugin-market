@@ -1,0 +1,15 @@
+{
+  "id": "dsh-qdrant",
+  "name": "Qdrant 星云",
+  "type": "bundle",
+  "package": "@setsunayang/dsh-qdrant",
+  "repo": "3546514206/dsh-qdrant",
+  "spec": "@setsunayang/dsh-qdrant",
+  "version": "v0.4.7",
+  "description": "Qdrant 向量库的 DSH 可视化客户端：浏览集合、语义搜索，把点渲染成可交互的 3D 星云。",
+  "tags": ["qdrant", "vector-db", "semantic-search", "visualization", "nebula"],
+  "category": "tools",
+  "license": "MIT",
+  "author": { "name": "setsunayang", "url": "https://github.com/3546514206" },
+  "source": "curated"
+}
