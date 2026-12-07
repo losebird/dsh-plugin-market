@@ -1,0 +1,26 @@
+{
+  "id": "dshq",
+  "name": "DSHQ 插件质量门禁",
+  "type": "bundle",
+  "repo": "Seramys/dshq",
+  "spec": "@dshq/dsh-plugin",
+  "description": "DSH 插件的质量门禁与认证：在独立进程里真实加载/卸载，检查 effect 泄漏、生命周期、HMR 残留和跨版本矩阵，产出质量分、徽章与 CI 退出码。能启动 ≠ 能卸载。",
+  "longDescription": "写一个 DSH 插件很快；让它安全卸载、在 DSH 升级后继续工作、通过企业评审很慢。DSHQ 把这些问题收进一个面板和一条命令：依赖图、effect 清单、生命周期顺序、HMR 残留、跨 DSH 版本的加载/卸载矩阵、15 条规则、clean/warning/broken 评分、report schema v1、README 徽章、GitHub Action 和可私有化的质量 registry。外部 runner 是法官，DSH 插件是仪表盘，@dshq/core 是法典——测「卸载插件」的代码不能住在被测插件里。装上面板后，侧栏就是插件体检台：总分、依赖图、副作用、场景 trace、问题与修复建议，一键重跑。",
+  "category": "dev",
+  "tags": [
+    "quality",
+    "ci",
+    "plugin-quality",
+    "effect-leak",
+    "compatibility-matrix",
+    "github-action",
+    "registry",
+    "testing"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Seramys",
+    "url": "https://github.com/Seramys"
+  },
+  "source": "curated"
+}
