@@ -1,0 +1,14 @@
+{
+  "id": "dsh-translation-mode",
+  "name": "会话翻译模式",
+  "type": "bundle",
+  "repo": "lijian-fighting/dsh-translation-mode",
+  "spec": "https://github.com/lijian-fighting/dsh-translation-mode/releases/download/v1.0.3/local-dsh-translation-mode-1.0.3.tgz",
+  "description": "通过输入栏按钮选择十种语言对之一，使用当前会话模型在中文和所选语言之间互译。",
+  "category": "session",
+  "license": "MIT",
+  "author": {
+    "name": "lijian-fighting",
+    "url": "https://github.com/lijian-fighting"
+  }
+}
