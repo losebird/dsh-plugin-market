@@ -1,0 +1,24 @@
+{
+  "id": "psympsym-dsh-notify",
+  "name": "dsh-notify",
+  "type": "bundle",
+  "repo": "psympsym/dsh-notify",
+  "spec": "https://github.com/psympsym/dsh-notify/releases/download/v2.1.0/dsh-notify-2.1.0.tgz",
+  "description": "带左侧栏入口的可扩展 DSH 通知中心：支持全自动保存、点击 Windows 弹窗唤醒窗口并跳转会话、前台聚焦静音、每渠道独立触发规则，以及 Windows 通知与提示音、Bark、飞书、钉钉、企业微信和自定义 JSON Webhook。",
+  "license": "MIT",
+  "author": {
+    "name": "psympsym",
+    "url": "https://github.com/psympsym"
+  },
+  "version": "v2.1.0",
+  "tags": [
+    "notify",
+    "toast",
+    "bark",
+    "feishu",
+    "dingtalk",
+    "wecom",
+    "webhook"
+  ],
+  "category": "comm"
+}
