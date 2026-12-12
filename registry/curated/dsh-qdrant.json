@@ -1,0 +1,26 @@
+{
+  "id": "dsh-qdrant",
+  "name": "Qdrant 星云",
+  "type": "bundle",
+  "package": "@setsunayang/dsh-qdrant",
+  "repo": "3546514206/dsh-qdrant",
+  "spec": "@setsunayang/dsh-qdrant",
+  "version": "v0.4.8",
+  "description": "Qdrant 向量库的 DSH 可视化客户端：集合管理、向量搜索、一键提炼会话要点，把点渲染成可交互的 3D 星云。",
+  "longDescription": "Qdrant 可视化客户端，在 DSH 右侧栏提供 Qdrant 的日常操作界面，替代 Qdrant 自带的 Web UI。\n\n![星云视图](https://raw.githubusercontent.com/3546514206/dsh-qdrant/main/docs/nebula-demo.gif)\n\n## 功能\n\n- **集合浏览**：集合列表（含点数）、集合详情（点数 / 维度 / 状态）\n- **样例数据**：紧凑列表，可切换显示点向量\n- **payload 过滤**：`字段=值`，多条件用 `&&` 连接\n- **向量搜索**：文字经 Embedding 服务向量化后在集合内检索，返回 Top-20\n- **集合管理**：新建集合（名称 / 维度 / 距离度量）、删除集合（二次确认）\n- **会话提炼**：把当前会话交给模型提炼成要点，写回集合；增量提炼，可重试失败条目\n\n## 星云视图\n\n会话页签把集合的点渲染成可交互的 3D 星系：30 种星系形态、差速自转、流式加载、悬停高亮、点选查看 payload。只取点 id，不传输向量；聚类增量更新，上万点保持 60 帧。\n\n## 配置\n\n设置页三张卡片：「Qdrant 设置」（Base URL + Token）、「Embedding 服务」（OpenAI 兼容 / Ollama）、「星云视图」（点数配额、自转速度）。连接信息只存本机 localStorage，不上传。",
+  "tags": [
+    "qdrant",
+    "vector-db",
+    "semantic-search",
+    "visualization",
+    "nebula",
+    "embedding"
+  ],
+  "category": "tools",
+  "license": "MIT",
+  "author": {
+    "name": "setsunayang",
+    "url": "https://github.com/3546514206"
+  },
+  "source": "curated"
+}
