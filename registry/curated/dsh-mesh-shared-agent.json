@@ -1,0 +1,21 @@
+{
+  "id": "dsh-mesh-shared-agent",
+  "name": "Mesh Shared Agent · 多地共享个人 Agent",
+  "type": "bundle",
+  "repo": "SongXihao-Alan/mesh-shared-agent",
+  "spec": "https://github.com/SongXihao-Alan/mesh-shared-agent/releases/download/v0.1.0/dsh-mesh-shared-agent-0.1.0.tgz",
+  "description": "在自己的多台电脑之间接续同一段对话，让获准设备使用本机模型和资料完成任务，共享长期记忆、性格和工作偏好。",
+  "longDescription": "桌面客户端负责配对、长期记忆、性格、权限和任务同步。独立的 Harness 插件可以列出共享设备、把任务交给选定设备、查询结果并延续同一会话。使用前请安装并打开 Mesh DSH 桌面端；执行设备需连接模型。三客户端接续已在一台实体 Mac 上验证，跨城两台实体机器仍待验证。",
+  "category": "agent",
+  "tags": [
+    "个人智能体",
+    "多设备协作",
+    "长期记忆",
+    "本地优先"
+  ],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "SongXihao-Alan",
+    "url": "https://github.com/SongXihao-Alan"
+  }
+}
