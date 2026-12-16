@@ -1,0 +1,21 @@
+{
+  "id": "dsh-whip-supervisor",
+  "name": "监工鞭策插件",
+  "type": "bundle",
+  "repo": "caseclose/dsh-whip-supervisor",
+  "spec": "dsh-whip-supervisor",
+  "version": "0.1.3",
+  "author": {
+    "name": "caseclose",
+    "url": "https://github.com/caseclose"
+  },
+  "description": "当主模型只思考、调工具而不输出用户可见正文时，由独立监工模型动态生成一句话中文催促并通过 agent.steer() 温和注入。",
+  "longDescription": "专为 DeepSeek Harness 设计的零运行时依赖宿主插件：给主模型配一位可配置的独立小模型监工，防止它陷入连续静默思考与工具调用而迟迟不给用户同步进展。\n\n- **双重触发**：连续 N 个工具步未输出可见正文时触发（默认 2 步、30 秒冷却），并在回合收尾（`agent/turn-stopping`）时对静默收尾再补兜底\n- **独立监工模型**：通过官方 `ctx.llm.stream()` 调用任意已配置 provider/model（默认 `deepseek-account` / `deepseek-flash`，`reasoningEffort: off`），不污染主模型上下文\n- **输出清洗与兜底**：自动清洗多行/控制字符并限长，经 `agent.steer()` 以 `source: { kind: \"whip-supervisor\", form: \"notice\" }` 温和注入；超时、报错或空回复时无缝回退静态催促\n- **严格安全阀**：单轮上限（默认 3 次）、超时与 AbortSignal 取消、自动跳过 `subagent` / `side` / `delegationDepth > 0` 子会话，防自我循环\n- **即装即用**：原生 `package.json#dsh.bundle`（`cordis.patch.yml`），零运行时依赖，兼容 `dsh ^0.3.0-rc.2`，MIT 开源\n\n项目主页：https://caseclose.github.io/dsh-whip-supervisor/",
+  "tags": ["supervisor", "agent", "steer", "workflow", "nudge"],
+  "category": "agent",
+  "license": "MIT",
+  "source": "curated",
+  "install": {
+    "method": "dsh-plugin-add"
+  }
+}
