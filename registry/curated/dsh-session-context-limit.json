@@ -4,16 +4,17 @@
   "type": "bundle",
   "package": "dsh-session-context-limit",
   "repo": "derrickcyt/dsh-session-context-limit",
-  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.1.2/dsh-session-context-limit-1.1.2.tgz",
-  "version": "v1.1.2",
+  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.2.0/dsh-session-context-limit-1.2.0.tgz",
+  "version": "v1.2.0",
   "author": {
     "name": "derrickcyt",
     "url": "https://github.com/derrickcyt"
   },
-  "description": "在模型菜单为当前会话设置更低的生效上下文窗口上限，自动压缩仍沿用默认触发阈值公式，仅影响当前会话。",
-  "longDescription": "# Session Context Limit\n\n在 DeepSeek Harness Web 的模型菜单中，为当前会话设置更低的生效上下文窗口上限。\n\n- 仅当前会话生效，设置持久化，重启后仍然有效。\n- 自动压缩继续使用默认触发阈值公式，只把窗口 `W` 替换为 `min(模型窗口, 会话上限)`。\n- 菜单会显示生效窗口、触发阈值、当前用量，以及当前模型的最小可用上限。\n- 上限过低（无法形成压缩触发阈值）时不会生效，并提示可用的最小值。\n- 提供 300K / 600K / 1M 预设与自定义输入；当前模型不可用的预设会被禁用并说明原因。\n- 清除设置即可恢复模型默认窗口。\n\n安装：`dsh plugin --profile web add dsh-session-context-limit`",
+  "description": "在模型菜单为当前会话设置上下文窗口上限与单次输出上限，并可为指定模型声明默认能力；自动压缩仍沿用默认阈值公式。",
+  "longDescription": "# Session Context Limit\n\n在 DeepSeek Harness Web 的模型菜单中，为当前会话设置生效上下文窗口上限和单次输出上限，并可为指定模型声明默认上下文与默认输出能力。\n\n- 仅当前会话生效，两项设置分别持久保存，重启后仍然有效。\n- 自动压缩继续使用默认触发阈值公式，只把窗口 `W` 替换为 `min(模型窗口, 会话上限)`；输出上限决定公式中的输出预留 `O`。\n- 菜单会显示生效窗口、触发阈值、当前用量、生效输出上限和模型默认输出。\n- 上下文上限过低（无法形成压缩触发阈值）时不会生效，并提示可用的最小值；增大输出上限时也会重新校验上下文上限。\n- 提供 300K / 600K / 1M 上下文预设和 128K / 256K 输出预设，均可自定义；当前模型不可用的上下文预设会被禁用并说明原因。\n- 插件默认声明 `tencent-intranet/deepseek-v4.1-flash-ioa` 的上下文窗口为 600,000、输出上限为 128,000；可用 `modelDefaults` 配置覆盖。\n- 清除设置即可恢复模型默认窗口或默认输出。\n\n安装：`dsh plugin --profile web add dsh-session-context-limit`",
   "tags": [
     "context",
+    "output",
     "compaction",
     "session",
     "model-menu"
