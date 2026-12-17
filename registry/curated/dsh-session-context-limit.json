@@ -4,14 +4,14 @@
   "type": "bundle",
   "package": "dsh-session-context-limit",
   "repo": "derrickcyt/dsh-session-context-limit",
-  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.0.0/dsh-session-context-limit-1.0.0.tgz",
-  "version": "v1.0.0",
+  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.1.0/dsh-session-context-limit-1.1.0.tgz",
+  "version": "v1.1.0",
   "author": {
     "name": "derrickcyt",
     "url": "https://github.com/derrickcyt"
   },
   "description": "在模型菜单为当前会话设置更低的生效上下文窗口上限，自动压缩仍沿用默认触发阈值公式，仅影响当前会话。",
-  "longDescription": "# Session Context Limit\n\n在 DeepSeek Harness Web 的模型菜单中，为当前会话设置更低的生效上下文窗口上限。\n\n- 仅当前会话生效，设置持久化，重启后仍然有效。\n- 自动压缩继续使用默认触发阈值公式，只把窗口 `W` 替换为 `min(模型窗口, 会话上限)`。\n- 菜单会显示生效窗口、触发阈值、当前用量，以及当前模型的最小可用上限。\n- 上限过低（无法形成压缩触发阈值）时不会生效，并提示可用的最小值。\n- 清除设置即可恢复模型默认窗口。\n\n安装：`dsh plugin --profile web add dsh-session-context-limit`",
+  "longDescription": "# Session Context Limit\n\n在 DeepSeek Harness Web 的模型菜单中，为当前会话设置更低的生效上下文窗口上限。\n\n- 仅当前会话生效，设置持久化，重启后仍然有效。\n- 自动压缩继续使用默认触发阈值公式，只把窗口 `W` 替换为 `min(模型窗口, 会话上限)`。\n- 菜单会显示生效窗口、触发阈值、当前用量，以及当前模型的最小可用上限。\n- 上限过低（无法形成压缩触发阈值）时不会生效，并提示可用的最小值。\n- 提供 300K / 600K / 1M 预设与自定义输入；当前模型不可用的预设会被禁用并说明原因。\n- 清除设置即可恢复模型默认窗口。\n\n安装：`dsh plugin --profile web add dsh-session-context-limit`",
   "tags": [
     "context",
     "compaction",
