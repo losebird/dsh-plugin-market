@@ -1,0 +1,26 @@
+{
+  "id": "dsh-image-video",
+  "name": "dsh-image-video",
+  "type": "bundle",
+  "repo": "ihero3/dsh-image-video",
+  "spec": "dsh-image-video",
+  "description": "DeepSeek Harness 的图片与视频创作工作台：文生图 / 图生图、文生视频 / 图生视频，语音合成与语音克隆，含项目、分镜、专业工作流画布、时间轴精剪与导出。",
+  "license": "MIT",
+  "author": {
+    "name": "ihero3",
+    "url": "https://github.com/ihero3"
+  },
+  "version": "1.1.4",
+  "category": "tools",
+  "tags": [
+    "image",
+    "video",
+    "image-generation",
+    "video-generation",
+    "tts",
+    "voice-clone",
+    "timeline",
+    "storyboard"
+  ],
+  "source": "curated"
+}
