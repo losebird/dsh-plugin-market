@@ -1,0 +1,24 @@
+{
+  "id": "dsh-session-context-limit",
+  "name": "Session Context Limit",
+  "type": "bundle",
+  "package": "dsh-session-context-limit",
+  "repo": "derrickcyt/dsh-session-context-limit",
+  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.2.2/dsh-session-context-limit-1.2.2.tgz",
+  "version": "v1.2.2",
+  "author": {
+    "name": "derrickcyt",
+    "url": "https://github.com/derrickcyt"
+  },
+  "description": "把上下文窗口和单次输出放在模型菜单里一起管：按会话选择、按模型校验、低于当前用量时给出压缩引导；默认窗口与模型原生能力分开，1M 窗口仍可按需选择。",
+  "longDescription": "# Session Context Limit\n\n在 DSH Web 的模型菜单里，为当前会话同时管理生效上下文窗口与单次输出上限。它解决的不是“多一个滑块”，而是上下文、输出和自动压缩三件事彼此不独立的问题。\n\n- **两项设置一起管**：选择 300K / 600K / 1M 或自定义上下文上限，同时选择 128K / 256K 或自定义单次输出上限；每次保存都会重新校验另一项是否仍然成立，避免较大的输出预留把压缩空间吃光。\n- **沿用压缩器的真实规则**：不另立阈值，继续使用当前压缩引擎的默认公式 `floor(min(W' × thresholdRatio, W' − O − headroomTokens))`，只把 `W'` 换成按会话生效的窗口；更换模型或压缩策略后，提示与阈值随之更新。\n- **设置与模型能力分开**：`defaultContextLimit` 只决定“恢复默认”回到哪里，`contextWindow` 只能下调模型原生的能力上限；内置给 `deepseek-v4.1-flash-ioa` 的 600K 默认值不会再把原生 1M 窗口隐藏掉，1M 仍可作为显式上限选择。\n- **低于当前用量时给出下一步**：显示当前 token 用量与压缩阈值；若上限已低于现有上下文，空闲会话提供“立即压缩”，运行中的会话提示下一条消息发送前会自动压缩，关闭自动压缩时则要求手动 `/compact`。\n- **按会话持久化**：设置保存在会话日志之外，重启后仍对同一个会话生效，不影响其他会话；工作区里其它读取 `context.contextWindow` 的显示也会看到生效窗口。\n- **按模型声明默认值**：可用 `modelDefaults` 为指定模型配置默认会话上限、默认输出，或下调其原生能力上限；未配置的模型保持适配器原值。\n\n内置示例是 `tencent-intranet/deepseek-v4.1-flash-ioa`：默认会话上限 600,000、默认输出 128,000，同时保留原生 1,000,000 窗口。\n\n## 边界\n\n- 窗口上限必须低于或等于模型原生窗口，且要留出压缩阈值与保留目标；过低的值会被拒绝并提示当前模型的最小可用值。\n- 只是通过 DSH 的压缩机制管理上下文，不修改模型权重、路由或上下文计费。\n- 不自动提升模型的物理能力上限；`contextWindow` 只能下调，不能把模型窗口调大。\n- 仅 Web 界面提供入口，需要 DSH `>= 0.2.2-rc.5`。\n\n安装：`dsh plugin --profile web add dsh-session-context-limit`\n",
+  "tags": [
+    "context",
+    "output",
+    "compaction",
+    "session",
+    "model-menu"
+  ],
+  "category": "session",
+  "license": "MIT"
+}
