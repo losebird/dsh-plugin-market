@@ -1,0 +1,27 @@
+{
+  "id": "dsh-ui-enhance",
+  "name": "DSH 界面增强",
+  "type": "bundle",
+  "package": "@moyuer233/dsh-ui-enhance",
+  "repo": "moyuer233/dsh-ui-enhance",
+  "spec": "@moyuer233/dsh-ui-enhance",
+  "version": "2.6.1",
+  "author": {
+    "name": "moyuer233",
+    "url": "https://github.com/moyuer233"
+  },
+  "description": "面向 DeepSeek Harness 的界面与用量增强插件：分组与拖拽工作区、树形会话层级、图标折叠导航、悬浮会话面板、随机点阵鲸鱼、流式文字渐入，以及 DeepSeek 余额与用量监控。",
+  "longDescription": "面向 DeepSeek Harness 的本地界面增强插件，原名「更好的侧边栏」。\n\n- **工作区与分组**：新建、重命名、归档、解散与拖动分组；把工作区拖入分组或拖出；右键永久删除会话。\n- **树形会话与状态线**：分组 → 工作区 → 会话统一使用圆角树线；当前会话以主题色细线标示，正在工作的会话显示循环扫光。\n- **侧栏导航**：原生可折叠为 68px 图标栏；向下滚动工作区列表后，纵向图文导航收成吸顶的一行 28px 小图标，工作区工具栏固定，回到顶部恢复。\n- **悬浮会话面板**：不挤压正文，可拖动并记住位置；有任务运行时 1px 圆角边框上有同色光弧扫过。\n- **视觉与流式输出**：任意页面随机播放官方点阵鲸鱼水印；最终回答、思考与过程摘要的新文字按字素纯透明度渐入，超预算批次直接使用原生文本。\n- **DeepSeek 余额与用量**：默认复用 DSH 登录态，在会话头部与侧栏底部显示余额、Token 与费用，支持独立显示项、低余额提醒、充值入口和平台 Token 兜底；不包含本地用量代理。\n- **原生右侧栏设置**：统一开关鲸鱼背景、余额显示与文字渐入，余额详细配置内嵌在「高级」，支持反馈与仓库入口。\n\n安装：`dsh plugin --profile web add @moyuer233/dsh-ui-enhance`，重启 DSH 后生效。要求 DSH `^0.3.0-rc.3`，MIT 许可证。",
+  "tags": [
+    "ui",
+    "sidebar",
+    "workspace-groups",
+    "session-panel",
+    "streaming-text",
+    "animation",
+    "token-usage"
+  ],
+  "category": "ui",
+  "license": "MIT",
+  "source": "curated"
+}
