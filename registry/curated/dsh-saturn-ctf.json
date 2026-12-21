@@ -1,0 +1,17 @@
+{
+  "id": "dsh-saturn-ctf",
+  "name": "dsh-saturn-ctf",
+  "type": "bundle",
+  "repo": "shizuki-mio/dsh-saturn-ctf",
+  "spec": "dsh-saturn-ctf",
+  "description": "把 CTF / 渗透测试请求自动派发给本机 Saturn 运行时（ctf@1，Docker 沙箱），在侧边栏终端实时显示进度，并把结果回报到会话。",
+  "license": "MIT",
+  "author": {
+    "name": "shizuki-mio",
+    "url": "https://github.com/shizuki-mio"
+  },
+  "version": "v0.3.4",
+  "tags": ["ctf", "pentest", "saturn", "security", "sandbox"],
+  "category": "tools",
+  "source": "curated"
+}
