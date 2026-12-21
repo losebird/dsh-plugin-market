@@ -4,8 +4,8 @@
   "type": "bundle",
   "package": "dsh-session-context-limit",
   "repo": "derrickcyt/dsh-session-context-limit",
-  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.2.2/dsh-session-context-limit-1.2.2.tgz",
-  "version": "v1.2.2",
+  "spec": "https://github.com/derrickcyt/dsh-session-context-limit/releases/download/v1.2.3/dsh-session-context-limit-1.2.3.tgz",
+  "version": "v1.2.3",
   "author": {
     "name": "derrickcyt",
     "url": "https://github.com/derrickcyt"
