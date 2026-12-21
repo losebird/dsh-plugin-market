@@ -1,0 +1,27 @@
+{
+  "id": "skydive-desktop-companion",
+  "name": "Skydive 桌面语音与 Computer Use 搭档",
+  "type": "bundle",
+  "repo": "bandageok1223/dsh-skydive",
+  "spec": "https://github.com/bandageok1223/dsh-skydive/releases/download/v1.7.4/dsh-skydive-1.7.4.tgz",
+  "description": "DeepSeek Harness 的开源桌面语音与 Computer Use 搭档：用悬浮玻璃输入栏说话或打字、圈选屏幕区域，并将意图交给可验证的桌面操作。",
+  "longDescription": "Skydive 把语音、文字与桌面执行接到 DeepSeek Harness。它常驻屏幕边缘，以一枚可拖动的玻璃鲸标识呈现；点击即可展开输入栏或切换连续语音。\n\n- **语音与文字**：连续聆听和文字输入始终可切换；语音前端过滤停顿、噪声及部分评价性旁白。语音模型/服务由用户现有 DSH 配置提供。\n- **圈选即附件**：按住 Alt 圈出屏幕区域，松手后把该区域截图附到下一句语音或文字指令。\n- **Computer Use**：基于官方 CUA 与预设工具执行点击、输入、滚动、表单填写及跨窗口操作；桌面上的真实键鼠输入会接管并停止自动操作。\n- **按需本地感知**：提供原生窗口/弹窗枚举与谨慎的控件记忆；可选本地 RapidOCR 返回文字位置与坐标，缺失运行库时明确返回不可用。OCR 的 Python 推理依赖不包含在安装包中，需要按仓库 README 单独安装。\n- **执行节奏与边界**：内容变化与稳定窗口回执、有界网络调用、新建任务边界续聊与语音队列/抢占；鼠标坐标脚本仍可能受网站变化、权限和模型路由延迟影响。\n\n**安装**：此条目指向 v1.7.4 的预构建 GitHub Release tarball。桌面悬浮窗支持 Windows/macOS，主要真实机器验证在 Windows 完成；macOS 需自行授予屏幕录制与辅助功能权限。升级或替换运行中的 helper 前请先停用旧版本并正常重启 DSH。\n\n**来源与边界**：MIT 开源项目，源代码、安装说明、测试与实测记录均在 [bandageok1223/dsh-skydive](https://github.com/bandageok1223/dsh-skydive)。它是独立社区项目，不是 DeepSeek 官方产品；尚未宣称与任何其他语音桌面代理同速或通用任务全自动成功。",
+  "category": "tools",
+  "tags": [
+    "voice",
+    "computer-use",
+    "ocr",
+    "desktop-automation",
+    "accessibility",
+    "gui-agent",
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "bandageok1223",
+    "url": "https://github.com/bandageok1223"
+  },
+  "source": "curated",
+  "version": "1.7.4"
+}
