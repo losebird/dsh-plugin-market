@@ -5,9 +5,9 @@
   "package": "dsh-report-ledger",
   "repo": "stone-brick/dsh-report-ledger",
   "spec": "dsh-report-ledger",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "description": "把代理之间的汇报持久化为本地可审计账本，支持持久投递、回执、共写、修正、结案、交接与会话时间线。",
-  "longDescription": "## 它做什么\n\n`dsh-report-ledger` 为 DSH 增加持久化的代理间汇报机制。收件方不在线时投递仍记在账上，重新驻留时自动送达；缩略进入模型上下文，正文留在本机按需读取。\n\n- **汇报与传递**：主送、抄送、转呈、共写，以及通过 `parent` 关联的上游汇报线程。\n- **可追溯生命周期**：回执、贡献、修正、结案与自动重开；每次操作追加到只增的传递路径，并区分实际活动与仅读取。\n- **等待与交接**：结构化开放问题；未送达投递可转移；会话退役时可交接未结汇报与待送达投递。\n- **界面**：Web profile 在会话头部提供「汇报」时间线标签页，在右侧栏提供汇报画布。\n- **工作区（默认关闭）**：可让一份汇报拥有独立的 git 检出，支持认领、交还与结案清理策略。\n\n## 数据与边界\n\n账本保存在本机 `$DSH_HOME/report-ledger/`（可用 `DSH_REPORT_LEDGER_ROOT` 覆盖），不上传任何地方。浏览器通过 loopback 上的 GET 只读端点读取；写操作只经模型工具。投递为 at-least-once，写操作在单进程内串行化，跨进程共享同一账本不在当前保证内。\n\n## 安装与要求\n\n要求 DSH 0.2.0-rc.2 至 0.3 线、Node.js 20 及以上。Web profile 安装：\n\n```sh\ndsh plugin --profile web add dsh-report-ledger\n```\n\n安装后重启 profile。卸载使用 `dsh plugin --profile web remove dsh-report-ledger`。",
+  "longDescription": "## 它做什么\n\n`dsh-report-ledger` 为 DSH 增加持久化的代理间汇报机制。收件方不在线时投递仍记在账上，重新驻留时自动送达；缩略进入模型上下文，正文留在本机按需读取。\n\n- **汇报与传递**：主送、抄送、转呈、共写，以及通过 `parent` 关联的上游汇报线程。\n- **可追溯生命周期**：回执、贡献、修正、结案与自动重开；每次操作追加到只增的传递路径，并区分实际活动与仅读取。\n- **等待与交接**：结构化开放问题；未送达投递可转移；会话退役时可交接未结汇报与待送达投递。\n- **界面**：Web profile 在会话头部提供「汇报」时间线标签页，在右侧栏提供汇报画布。\n- **工作区（默认关闭）**：可让一份汇报拥有独立的 git 检出，支持认领、交还与结案清理策略。\n\n## 数据与边界\n\n账本保存在本机 `$DSH_HOME/report-ledger/`（可用 `DSH_REPORT_LEDGER_ROOT` 覆盖），不上传任何地方。浏览器通过受 DSH 宿主认证保护的 loopback GET 只读端点读取；写操作只经模型工具。投递为 at-least-once，写操作在单进程内串行化，跨进程共享同一账本不在当前保证内。\n\n## 安装与要求\n\n要求 DSH ≥ 0.2.3 且 < 0.4.0、Node.js 20 及以上。Web profile 安装：\n\n```sh\ndsh plugin --profile web add dsh-report-ledger\n```\n\n安装后重启 profile。卸载使用 `dsh plugin --profile web remove dsh-report-ledger`。",
   "tags": [
     "multi-agent",
     "collaboration",
