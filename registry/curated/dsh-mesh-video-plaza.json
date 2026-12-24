@@ -1,0 +1,20 @@
+{
+  "id": "dsh-mesh-video-plaza",
+  "name": "Mesh DSH 视频需求广场",
+  "type": "bundle",
+  "repo": "SongXihao-Alan/mesh-dsh",
+  "spec": "https://github.com/SongXihao-Alan/mesh-dsh/releases/download/dsh-video-v0.1.0/dsh-mesh-video-plaza-0.1.0.tgz",
+  "description": "在 DeepSeek Harness 对话里按状态查找免费的公开 AI 视频订单，显示标题和状态。",
+  "longDescription": "安装后问“Mesh DSH 现在有哪些视频订单可以接？”。插件通过 mesh_video_jobs 只读查询公开目录，每次最多显示 25 条。发单、接单、换机、交付、验收和保密订单由 Mesh DSH 桌面客户端处理。",
+  "tags": [
+    "AI 视频",
+    "算力共享",
+    "订单"
+  ],
+  "category": "tools",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "SongXihao-Alan",
+    "url": "https://github.com/SongXihao-Alan"
+  }
+}
