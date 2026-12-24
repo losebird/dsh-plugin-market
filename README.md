@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19163** 个插件 · **18254** 个可一键安装
+**19164** 个插件 · **18255** 个可一键安装
 
 安装市场：
 
@@ -18,7 +18,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 ## 目录
 
 - [界面与主题](#ui) (4193)
-- [会话与记忆](#session) (4028)
+- [会话与记忆](#session) (4029)
 - [Agent 与工作流](#agent) (2566)
 - [工具与集成](#tools) (1906)
 - [开发与输入](#dev) (1048)
@@ -8255,6 +8255,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-provider-balance](https://github.com/aka-danielZhang/dsh-provider-balance) DSH out-of-tree plugin: provider quota readout beside the composer context meter (zai GLM  ⭐ 0 ⬇ 0 · 未验证 · 手动安装 · v0.2.0
 - [dsh-plugin-safety](https://github.com/Seryta/dsh-plugin-safety) DSH 插件健康告警：预检失败自动禁用后页面持久弹窗；出现不可用插件告警即自动创建 headless 修复会话，叉掉前刷新/重开页面告警都在 ⭐ 0 ⬇ 0
 - [dsh-qqbot](https://github.com/belowthetree/dsh-qqbot) QQ official bot bridge for DeepSeek Harness: /qqbot command, bound-session routing, QQ-sid ⭐ 0 ⬇ 0 · 未验证
+- [Session Context Limit](https://github.com/derrickcyt/dsh-session-context-limit) 把上下文窗口和单次输出放在模型菜单里一起管：按会话选择、按模型校验、低于当前用量时给出压缩引导；默认窗口与模型原生能力分开，1M 窗口仍可按需选择。 ⭐ 0 ⬇ 0 · v1.2.3
 
 ## Agent 与工作流
 
