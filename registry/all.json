@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:50:32.369Z",
+  "updatedAt": "2026-12-24T12:51:53.657Z",
   "items": [
     {
       "id": "rea-agents",
@@ -213520,38 +213520,6 @@
       "category": "comm"
     },
     {
-      "id": "local-dsh-notify",
-      "name": "@local/dsh-notify",
-      "type": "bundle",
-      "package": "@local/dsh-notify",
-      "repo": "psympsym/dsh-notify",
-      "githubId": 1486789568,
-      "spec": "github:psympsym/dsh-notify#v2.1.0",
-      "version": "v2.1.0",
-      "releaseCheckedAt": "2026-12-19T11:44:56.555Z",
-      "author": {
-        "name": "psympsym",
-        "url": "https://github.com/psympsym"
-      },
-      "description": "Extensible notification center with a left-sidebar panel: Windows Toast & chime (click-to-jump), Bark, Feishu, DingTalk, WeCom, and custom JSON webhooks with per-channel trigger rules.",
-      "tags": [
-        "notification"
-      ],
-      "license": "MIT",
-      "downloads": 9,
-      "stars": 2,
-      "releasedAt": "2026-12-10T12:58:36Z",
-      "topicSourced": false,
-      "verified": true,
-      "install": {
-        "method": "manual",
-        "source": "readme"
-      },
-      "source": "auto",
-      "auto": true,
-      "category": "ui"
-    },
-    {
       "id": "pixelbar-one-look",
       "name": "pixelbar-one-look",
       "type": "bundle",
@@ -374229,6 +374197,35 @@
         "source": "readme"
       },
       "status": "unavailable"
+    },
+    {
+      "id": "psympsym-dsh-notify",
+      "name": "dsh-notify",
+      "type": "bundle",
+      "repo": "psympsym/dsh-notify",
+      "spec": "https://github.com/psympsym/dsh-notify/releases/download/v2.1.0/dsh-notify-2.1.0.tgz",
+      "description": "带左侧栏入口的可扩展 DSH 通知中心：支持全自动保存、点击 Windows 弹窗唤醒窗口并跳转会话、前台聚焦静音、每渠道独立触发规则，以及 Windows 通知与提示音、Bark、飞书、钉钉、企业微信和自定义 JSON Webhook。",
+      "license": "MIT",
+      "author": {
+        "name": "psympsym",
+        "url": "https://github.com/psympsym"
+      },
+      "version": "v2.1.0",
+      "tags": [
+        "notify",
+        "toast",
+        "bark",
+        "feishu",
+        "dingtalk",
+        "wecom",
+        "webhook"
+      ],
+      "category": "comm",
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
     },
     {
       "id": "dsh-plugin-call-me",
@@ -634056,6 +634053,64 @@
         "session"
       ],
       "category": "tools",
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
+    },
+    {
+      "id": "deep-schedule",
+      "name": "DeepSchedule",
+      "type": "pack",
+      "repo": "xuxugei07/DeepSchedule",
+      "spec": "https://github.com/xuxugei07/DeepSchedule/releases/download/DeepSchedule-V1.0.4/DeepSchedule-V1.0.4-Basic.zip",
+      "version": "v1.0.4",
+      "description": "桌面上趴着的鲸鱼娘：单击看今天的课，双击碎碎念 + 报余额，连敲八下暴走",
+      "longDescription": "把课程表变成一只趴在桌面右下角的鲸鱼娘。\n\n**能做什么**\n\n- 单击：弹出本周课程表（支持 xlsx / xls / 教务系统 html / csv 导入）\n- 双击：随机一句碎碎念，并显示 DeepSeek 账户余额（低于 5 元会喊饿）\n- 连敲 8 下：暴走（收起所有窗口 + 竖向弹跳 + 循环音效），再敲 8 下恢复\n- 右键：今日课程 / 一起画画 / 换肤 / 导入皮肤 / 导入课表 / 设置周次 / 边框颜色\n- 拖动换位置，全屏应用时自动隐藏\n\n**附带技能**：`deepschedule` —— 装好后 agent 也能回答「今天有什么课」。\n\n**凭据用途**：双击时会读本机 `~/.dsh/.credentials.yaml` 中 `deepseek-account-platform/default` 的 token，仅用于调用 DeepSeek 官方余额接口取一个数字，不上传、不存储、不发给第三方；`config.json` 里 `\"balance\": false` 可关闭。除该接口外桌宠不联网。\n\n**许可分层**：代码 MIT；美术资源（立绘/皮肤）CC BY-NC-SA 4.0，禁止商用，署名链见包内 `NOTICE.md`。市场安装的是 Basic 资产，**不含任何第三方音频**；想听视频原声请下 Releases 里的 `-Original`（非商业，音轨版权归原视频作者）。\n\n**版本**：Basic（本条目）／Minimal（仅课表）／SD（附带 SeekPainting 绘画技能）。三者**均不含任何第三方音频**；旧 Original 版因音轨版权属于他人视频，已停止分发。",
+      "category": "fun",
+      "tags": [
+        "desktop-pet",
+        "timetable",
+        "anime"
+      ],
+      "license": "MIT AND CC-BY-NC-SA-4.0",
+      "author": {
+        "name": "XuGar",
+        "url": "https://github.com/xuxugei07"
+      },
+      "contents": {
+        "skills": [
+          "deepschedule"
+        ],
+        "presets": []
+      },
+      "install": {
+        "method": "pack",
+        "source": "curated"
+      },
+      "source": "curated",
+      "verified": true
+    },
+    {
+      "id": "dsh-mesh-video-plaza",
+      "name": "Mesh DSH 视频需求广场",
+      "type": "bundle",
+      "repo": "SongXihao-Alan/mesh-dsh",
+      "spec": "https://github.com/SongXihao-Alan/mesh-dsh/releases/download/dsh-video-v0.1.0/dsh-mesh-video-plaza-0.1.0.tgz",
+      "description": "在 DeepSeek Harness 对话里按状态查找免费的公开 AI 视频订单，显示标题和状态。",
+      "longDescription": "安装后问“Mesh DSH 现在有哪些视频订单可以接？”。插件通过 mesh_video_jobs 只读查询公开目录，每次最多显示 25 条。发单、接单、换机、交付、验收和保密订单由 Mesh DSH 桌面客户端处理。",
+      "tags": [
+        "AI 视频",
+        "算力共享",
+        "订单"
+      ],
+      "category": "tools",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "SongXihao-Alan",
+        "url": "https://github.com/SongXihao-Alan"
+      },
       "source": "curated",
       "verified": true,
       "install": {

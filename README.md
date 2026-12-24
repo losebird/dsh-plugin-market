@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19168** 个插件 · **18259** 个可一键安装
+**19170** 个插件 · **18261** 个可一键安装
 
 安装市场：
 
@@ -17,16 +17,16 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 
 ## 目录
 
-- [界面与主题](#ui) (4193)
+- [界面与主题](#ui) (4192)
 - [会话与记忆](#session) (4030)
 - [Agent 与工作流](#agent) (2567)
-- [工具与集成](#tools) (1907)
+- [工具与集成](#tools) (1908)
 - [开发与输入](#dev) (1048)
-- [通信与移动](#comm) (698)
+- [通信与移动](#comm) (699)
 - [安全与权限](#auth) (867)
 - [技能与扩展](#skills) (426)
 - [市场与发现](#market) (1151)
-- [趣味与个性](#fun) (251)
+- [趣味与个性](#fun) (252)
 - [其他](#other) (2030)
 
 ## 界面与主题
@@ -1375,7 +1375,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-popup-cards](https://github.com/Leo1958923515/dsh-popup-cards) Topmost DSH-styled Windows cards for DeepSeek Harness approvals, questions and finished ru ⭐ 2 ⬇ 0
 - [dsh-task-notifier](https://github.com/lizhijie429/dsh-task-notifier) DSH Host plugin: monitor agent turn status, send OS notifications (Windows toasts branded  ⭐ 2 ⬇ 0 · 手动安装 · v0.13.2
 - [dsh-windows-notifications](https://github.com/lsq-dsh-plugins/dsh-windows-notifications) Windows desktop notifications, sounds, and DSH-styled in-app notification cards for DeepSe ⭐ 2 ⬇ 0
-- [dsh-notify](https://github.com/psympsym/dsh-notify) Extensible notification center with a left-sidebar panel: Windows Toast & chime (click-to- ⭐ 2 ⬇ 9 · 手动安装 · v2.1.0
 - [minecraft-dev-starter](https://github.com/Chemiofitor4096/minecraft-dev-starter) DSH plugin that detects Minecraft mod projects, launches run targets from the session head ⭐ 2 ⬇ 0 · 手动安装 · v0.2.2
 - [dsh-genome](https://github.com/Elohia/dsh-genome) DSH 能力转化与组装引擎（钱学森工程控制论/系统论框架）：静态常驻层（三库管理 registry/metrics/进化树 + Web UI 基因组面板）+ 动态实验体（cordi ⭐ 2 ⬇ 2 · 手动安装 · v0.1.0
 - [dsh-ops-health](https://github.com/MiraculousGarfield/dsh-ops-health) One-click health check for a dsh deployment: a sidebar button runs the ops kit's check-hea ⭐ 2 ⬇ 0
@@ -12737,6 +12736,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [Skydive 桌面语音与 Computer Use 搭档](https://github.com/bandageok1223/dsh-skydive) DeepSeek Harness 的开源桌面语音与 Computer Use 搭档：用悬浮玻璃输入栏说话或打字、圈选屏幕区域，并将意图交给可验证的桌面操作。 ⭐ 0 ⬇ 0 · 1.7.4
 - [大烧货投资](https://github.com/LinXueyuanStdio/dsh-invest) 一次装好的 DSH 投资组合包：装好带图表、自选、资产与策略执行的投资内核，并附带 72 个组件插件（含 60 个数据源与执行提供方）。 ⭐ 0 ⬇ 0 · 1.0.2
 - [Project Todo List](https://github.com/huanglihome1996-rgb/dsh-project-todo-list) AI-ranked personal project todos in a new-session panel. After each normally completed tur ⭐ 0 ⬇ 0 · v1.2.0
+- [Mesh DSH 视频需求广场](https://github.com/SongXihao-Alan/mesh-dsh) 在 DeepSeek Harness 对话里按状态查找免费的公开 AI 视频订单，显示标题和状态。 ⭐ 0 ⬇ 0
 
 ## 开发与输入
 
@@ -14170,6 +14170,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-meep](https://github.com/omdsh-dev/dsh-meep) 可自定义的 dsh 桌宠，独立进程运行，默认状态保持安静，关键时刻给与提醒。 ⭐ 1 ⬇ 0 · 未验证 · 手动安装
 - [dsh-voice-kit](https://github.com/aaaadrop/dsh-voice-kit) Voice input (Web Speech API) and read-aloud (speechSynthesis) for the DeepSeek Harness web ⭐ 1 ⬇ 0 · 手动安装
 - [dsh-weixin](https://github.com/Stu-KatoMegumi/dsh-weixin) 微信 iLink 通道与 DSH 的流式智能代理插件 ⭐ 1 ⬇ 0 · 手动安装
+- [dsh-notify](https://github.com/psympsym/dsh-notify) 带左侧栏入口的可扩展 DSH 通知中心：支持全自动保存、点击 Windows 弹窗唤醒窗口并跳转会话、前台聚焦静音、每渠道独立触发规则，以及 Windows 通知与提示音、Bark ⭐ 0 ⬇ 0 · v2.1.0
 - [dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) Your DSH agent rings your own phone through the paid /call-me app, reads its question alou ⭐ 0 ⬇ 0
 - [DSH Pocket iOS](https://github.com/jqlong17/dsh-pocket-ios) 在 DSH「手机访问」设置页加入 iOS 客户端下载二维码与安装引导，把 DSH Pocket iOS 连接到本机 DSH。 ⭐ 0 ⬇ 0
 - [dsh-toast-log](https://github.com/lvwancong/dsh-toast-log) Toast 留痕铃铛：一闪而过的提示全部进可回看面板（IDEA Event Log 式）。网页 toast + Windows 系统通知双通道合并，侧栏铃铛 + 未读角标，SSE  ⭐ 0 ⬇ 0 · v0.1.7
@@ -17196,6 +17197,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-casual-conversation](https://github.com/QiJi-2001/dsh-casual-conversation)  ⭐ 0 ⬇ 0 · 未验证 · 手动安装
 - [whale-girl-desktop](https://github.com/DeeJ6126/whale-girl-desktop) Desktop companion pet for DeepSeek Harness (whale-girl), driven by the /whale-girl externa ⭐ 0 ⬇ 0 · 未验证 · 手动安装
 - [dsh-pet](https://github.com/npc-dao/dsh-pet) DSH Web pet with a bundled default and Codex-compatible imports ⭐ 0 ⬇ 0 · 未验证 · 手动安装
+- [DeepSchedule](https://github.com/xuxugei07/DeepSchedule) 桌面上趴着的鲸鱼娘：单击看今天的课，双击碎碎念 + 报余额，连敲八下暴走 ⭐ 0 ⬇ 0 · 扩展包 · v1.0.4
 
 ## 其他
 
