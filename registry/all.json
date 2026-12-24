@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:42:55.199Z",
+  "updatedAt": "2026-12-24T12:43:36.426Z",
   "items": [
     {
       "id": "rea-agents",
@@ -633920,6 +633920,33 @@
       },
       "source": "curated",
       "version": "1.7.4",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
+    },
+    {
+      "id": "dsh-bullmodel",
+      "name": "BullModel 多模型提供商",
+      "type": "bundle",
+      "repo": "BullModel/dsh-plugin-bullmodel",
+      "spec": "github:BullModel/dsh-plugin-bullmodel",
+      "version": "v1.0.0",
+      "description": "DeepSeek Harness 多模型统一 API 提供商与免 Key 实时比价工具：支持 OpenAI / Anthropic 双协议，覆盖 240+ 模型。",
+      "category": "dev",
+      "tags": [
+        "model-provider",
+        "openai-compatible",
+        "anthropic",
+        "pricing",
+        "deepseek"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "BullModel",
+        "url": "https://github.com/BullModel"
+      },
+      "source": "curated",
       "verified": true,
       "install": {
         "method": "dsh-plugin-add"

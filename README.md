@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19162** 个插件 · **18253** 个可一键安装
+**19163** 个插件 · **18254** 个可一键安装
 
 安装市场：
 
@@ -21,7 +21,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [会话与记忆](#session) (4028)
 - [Agent 与工作流](#agent) (2566)
 - [工具与集成](#tools) (1905)
-- [开发与输入](#dev) (1047)
+- [开发与输入](#dev) (1048)
 - [通信与移动](#comm) (697)
 - [安全与权限](#auth) (867)
 - [技能与扩展](#skills) (426)
@@ -13783,6 +13783,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-news](https://github.com/SongChengMing1/dsh-news) DSH Web GUI 新闻插件：侧边栏入口 + 弹窗聚合浏览国际新闻、知识科普、历史科普、AI 大模型新闻。Host 端 RSS 抓取/正文提取/图片代理（SSRF 防护 + 缓 ⭐ 0 ⬇ 0 · v0.1.0
 - [dsh-web-search-searxng](https://github.com/acdcgz/dsh-web-search-searxng) SearXNG-backed search provider (local meta-search JSON API) for the DeepSeek Harness web c ⭐ 0 ⬇ 0 · 手动安装
 - [dsh-anysearch](https://github.com/kenzone/dsh-anysearch) AnySearch-backed web search provider for DeepSeek Harness (ctx.web) ⭐ 0 ⬇ 0 · 未验证
+- [BullModel 多模型提供商](https://github.com/BullModel/dsh-plugin-bullmodel) DeepSeek Harness 多模型统一 API 提供商与免 Key 实时比价工具：支持 OpenAI / Anthropic 双协议，覆盖 240+ 模型。 ⭐ 0 ⬇ 0 · v1.0.0
 
 ## 通信与移动
 
