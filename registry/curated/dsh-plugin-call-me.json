@@ -1,0 +1,16 @@
+{
+  "id": "dsh-plugin-call-me",
+  "name": "dsh-plugin-call-me",
+  "type": "bundle",
+  "repo": "radres/dsh-plugin-call-me",
+  "spec": "https://github.com/radres/dsh-plugin-call-me/releases/download/v0.1.4/dsh-plugin-call-me-0.1.4.tgz",
+  "description": "Your DSH agent rings your own phone through the paid /call-me app, reads its question aloud and gets the spoken answer back as text; it can also text you. Everything goes through our hosted service (callmemcp.com/aiphone), no self-host: call and message text, turn-end summaries if you enable them, and the tool name in approval notices (on by default, approval.mode: off stops it). Turn-end summaries and inbound messages are off by default. With approval.mode: answer, a spoken yes allows that tool call.",
+  "category": "comm",
+  "tags": ["phone", "voice", "notifications"],
+  "license": "MIT",
+  "author": {
+    "name": "radres",
+    "url": "https://github.com/radres"
+  },
+  "source": "curated"
+}
