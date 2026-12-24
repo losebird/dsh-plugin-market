@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19167** 个插件 · **18258** 个可一键安装
+**19168** 个插件 · **18259** 个可一键安装
 
 安装市场：
 
@@ -20,7 +20,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [界面与主题](#ui) (4193)
 - [会话与记忆](#session) (4030)
 - [Agent 与工作流](#agent) (2568)
-- [工具与集成](#tools) (1906)
+- [工具与集成](#tools) (1907)
 - [开发与输入](#dev) (1048)
 - [通信与移动](#comm) (697)
 - [安全与权限](#auth) (867)
@@ -12737,6 +12737,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-show-diff](https://github.com/kaiarvin/dsh-show-diff) Expanded color-coded diff tool cards for the edit/write tools ⭐ 0 ⬇ 0 · 未验证 · 手动安装 · v0.1.0
 - [Skydive 桌面语音与 Computer Use 搭档](https://github.com/bandageok1223/dsh-skydive) DeepSeek Harness 的开源桌面语音与 Computer Use 搭档：用悬浮玻璃输入栏说话或打字、圈选屏幕区域，并将意图交给可验证的桌面操作。 ⭐ 0 ⬇ 0 · 1.7.4
 - [大烧货投资](https://github.com/LinXueyuanStdio/dsh-invest) 一次装好的 DSH 投资组合包：装好带图表、自选、资产与策略执行的投资内核，并附带 72 个组件插件（含 60 个数据源与执行提供方）。 ⭐ 0 ⬇ 0 · 1.0.2
+- [Project Todo List](https://github.com/huanglihome1996-rgb/dsh-project-todo-list) AI-ranked personal project todos in a new-session panel. After each normally completed tur ⭐ 0 ⬇ 0 · v1.2.0
 
 ## 开发与输入
 
