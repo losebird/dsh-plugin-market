@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:53:51.130Z",
+  "updatedAt": "2026-12-24T12:55:11.755Z",
   "items": [
     {
       "id": "rea-agents",
@@ -31441,39 +31441,6 @@
       "source": "auto",
       "auto": true,
       "category": "market"
-    },
-    {
-      "id": "setsunayang-dsh-qdrant",
-      "name": "@setsunayang/dsh-qdrant",
-      "type": "bundle",
-      "package": "@setsunayang/dsh-qdrant",
-      "repo": "3546514206/dsh-qdrant",
-      "githubId": 1475201752,
-      "spec": "github:3546514206/dsh-qdrant#v0.4.8",
-      "version": "v0.4.8",
-      "releaseCheckedAt": "2026-12-22T10:54:55.998Z",
-      "author": {
-        "name": "3546514206",
-        "url": "https://github.com/3546514206"
-      },
-      "description": "Qdrant visual client for DSH: right-sidebar entry, connection settings, and a 3D nebula session view",
-      "tags": [
-        "qdrant",
-        "vector-database"
-      ],
-      "license": "NOASSERTION",
-      "downloads": 0,
-      "stars": 36,
-      "releasedAt": "2026-12-07T01:27:16Z",
-      "topicSourced": false,
-      "verified": true,
-      "install": {
-        "method": "dsh-plugin-add",
-        "source": "readme"
-      },
-      "source": "auto",
-      "auto": true,
-      "category": "ui"
     },
     {
       "id": "dsh-skydive",
@@ -153327,45 +153294,6 @@
       "source": "auto",
       "auto": true,
       "category": "agent"
-    },
-    {
-      "id": "veritaswiki-dsh-evolution",
-      "name": "@veritaswiki/dsh-evolution",
-      "type": "bundle",
-      "package": "@veritaswiki/dsh-evolution",
-      "repo": "veritaswiki/dsh-evolution",
-      "githubId": 1449895961,
-      "spec": "github:veritaswiki/dsh-evolution#v0.3.0",
-      "version": "v0.3.0",
-      "releaseCheckedAt": "2026-12-19T11:16:42.592Z",
-      "author": {
-        "name": "veritaswiki",
-        "url": "https://github.com/veritaswiki"
-      },
-      "description": "DSH 进化：closed-loop skill self-evolution for DSH — post-turn review, optional directive fusion, 4-gate safety validation, SHA-256 ledger rollback, grouped tidy review, and a desktop/mobile PWA workbench.",
-      "tags": [
-        "cordis-plugin",
-        "dsh-evolution",
-        "hermes-agent",
-        "human-in-the-loop",
-        "local-first",
-        "nodejs",
-        "procedural-memory",
-        "pwa"
-      ],
-      "license": "MIT",
-      "downloads": 378,
-      "stars": 3,
-      "releasedAt": "2026-11-08T02:03:38Z",
-      "topicSourced": false,
-      "verified": true,
-      "install": {
-        "method": "dsh-plugin-add",
-        "source": "readme"
-      },
-      "source": "auto",
-      "auto": true,
-      "category": "session"
     },
     {
       "id": "new-project-init",
@@ -374199,6 +374127,65 @@
       "status": "unavailable"
     },
     {
+      "id": "dsh-qdrant",
+      "name": "Qdrant 星云",
+      "type": "bundle",
+      "package": "@setsunayang/dsh-qdrant",
+      "repo": "3546514206/dsh-qdrant",
+      "spec": "@setsunayang/dsh-qdrant",
+      "version": "v0.4.8",
+      "description": "Qdrant 向量库的 DSH 可视化客户端：集合管理、向量搜索、一键提炼会话要点，把点渲染成可交互的 3D 星云。",
+      "longDescription": "Qdrant 可视化客户端，在 DSH 右侧栏提供 Qdrant 的日常操作界面，替代 Qdrant 自带的 Web UI。\n\n![星云视图](https://raw.githubusercontent.com/3546514206/dsh-qdrant/main/docs/nebula-demo.gif)\n\n## 功能\n\n- **集合浏览**：集合列表（含点数）、集合详情（点数 / 维度 / 状态）\n- **样例数据**：紧凑列表，可切换显示点向量\n- **payload 过滤**：`字段=值`，多条件用 `&&` 连接\n- **向量搜索**：文字经 Embedding 服务向量化后在集合内检索，返回 Top-20\n- **集合管理**：新建集合（名称 / 维度 / 距离度量）、删除集合（二次确认）\n- **会话提炼**：把当前会话交给模型提炼成要点，写回集合；增量提炼，可重试失败条目\n\n## 星云视图\n\n会话页签把集合的点渲染成可交互的 3D 星系：30 种星系形态、差速自转、流式加载、悬停高亮、点选查看 payload。只取点 id，不传输向量；聚类增量更新，上万点保持 60 帧。\n\n## 配置\n\n设置页三张卡片：「Qdrant 设置」（Base URL + Token）、「Embedding 服务」（OpenAI 兼容 / Ollama）、「星云视图」（点数配额、自转速度）。连接信息只存本机 localStorage，不上传。",
+      "tags": [
+        "qdrant",
+        "vector-db",
+        "semantic-search",
+        "visualization",
+        "nebula",
+        "embedding"
+      ],
+      "category": "tools",
+      "license": "MIT",
+      "author": {
+        "name": "setsunayang",
+        "url": "https://github.com/3546514206"
+      },
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
+    },
+    {
+      "id": "skill-evolution",
+      "name": "DSH 进化 (dsh-evolution)",
+      "type": "bundle",
+      "repo": "veritaswiki/dsh-evolution",
+      "spec": "https://github.com/veritaswiki/dsh-evolution/releases/download/v0.2.0/dsh-evolution.tgz",
+      "description": "DSH 闭环技能自进化：回合后复盘并蒸馏技能草稿，四道代码级闸门、SHA-256 账本与单条回滚、Tidy 分组与手机 PWA。",
+      "license": "MIT",
+      "author": {
+        "name": "veritaswiki",
+        "url": "https://github.com/veritaswiki"
+      },
+      "version": "v0.2.0",
+      "longDescription": "DSH 进化给 DeepSeek Harness 补上技能写回闭环：每回合结束后只读复盘会话，把可复用经验蒸馏成 SKILL.md 草稿，经命名、frontmatter、禁用内容、体积与路径四道代码级闸门校验后，等待你采纳或驳回；默认只写 ~/.dsh/skills/.staging，不碰正式技能库。每次创建、补丁、批示、采纳、合并与归档都记入 .evolution_ledger.jsonl，文件内容按 SHA-256 去重存入 .evolution_backups/blobs，支持按单条回滚。草稿在桌面工作台和 /dsh-evolution/mobile 手机 PWA 中按 Tidy 分组审阅，可一键采纳、补充批示或恢复已驳回草稿。插件默认关闭，开启前会说明模型费用与会话摘录范围。",
+      "tags": [
+        "skills",
+        "self-evolution",
+        "review",
+        "ledger",
+        "pwa",
+        "workflow"
+      ],
+      "category": "skills",
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
+    },
+    {
       "id": "psympsym-dsh-notify",
       "name": "dsh-notify",
       "type": "bundle",
@@ -551032,33 +551019,22 @@
     },
     {
       "id": "dsh-idea-line",
-      "name": "dsh-idea-line",
+      "name": "IDEA 源码跳转",
       "type": "bundle",
-      "package": "dsh-idea-line",
       "repo": "lijian-fighting/dsh-idea-line",
-      "githubId": 1483142467,
-      "spec": "github:lijian-fighting/dsh-idea-line#v1.0.4",
-      "version": "v1.0.4",
-      "releaseCheckedAt": "2026-12-16T17:40:01.758Z",
+      "spec": "https://github.com/lijian-fighting/dsh-idea-line/releases/download/v1.0.4/dsh-idea-line-1.0.4.tgz",
+      "description": "在 Windows 上从 DSH 聊天里的文件引用打开 IntelliJ IDEA 并定位行号。",
+      "category": "dev",
+      "license": "MIT",
       "author": {
         "name": "lijian-fighting",
         "url": "https://github.com/lijian-fighting"
       },
-      "description": "Open a DSH source reference at its line in IntelliJ IDEA on Windows.",
-      "tags": [],
-      "license": "MIT",
-      "downloads": 1,
-      "stars": 0,
-      "releasedAt": "2026-12-04T07:01:28Z",
-      "topicSourced": false,
+      "source": "curated",
       "verified": true,
       "install": {
-        "method": "manual",
-        "source": "readme"
-      },
-      "source": "auto",
-      "auto": true,
-      "category": "other"
+        "method": "dsh-plugin-add"
+      }
     },
     {
       "id": "dsh-next-auto-update",
