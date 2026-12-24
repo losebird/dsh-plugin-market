@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:46:59.143Z",
+  "updatedAt": "2026-12-24T12:47:35.168Z",
   "items": [
     {
       "id": "rea-agents",
@@ -633962,6 +633962,35 @@
       ],
       "category": "session",
       "license": "MIT",
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
+    },
+    {
+      "id": "dsh-invest-workbench",
+      "name": "大烧货投资",
+      "type": "bundle",
+      "repo": "LinXueyuanStdio/dsh-invest",
+      "spec": "dsh-invest-workbench",
+      "package": "dsh-invest-workbench",
+      "version": "1.0.2",
+      "description": "一次装好的 DSH 投资组合包：装好带图表、自选、资产与策略执行的投资内核，并附带 72 个组件插件（含 60 个数据源与执行提供方）。",
+      "longDescription": "大烧货投资（DSH Invest Workbench）是面向个人交易者的 DSH 投资组合包：一次安装投资内核、首页、行情、自选、资产、策略执行、Pine 指标、定时任务与 60 个数据源/执行提供方。数据存放本地，模型自选。已测试 DSH 0.2.2-rc.5 与 0.3.0-rc.1。",
+      "category": "tools",
+      "tags": [
+        "invest",
+        "stock",
+        "chart",
+        "watchlist",
+        "portfolio"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "兮尘",
+        "url": "https://github.com/LinXueyuanStdio"
+      },
       "source": "curated",
       "verified": true,
       "install": {
