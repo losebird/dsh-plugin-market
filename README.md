@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19170** 个插件 · **18261** 个可一键安装
+**19171** 个插件 · **18262** 个可一键安装
 
 安装市场：
 
@@ -18,7 +18,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 ## 目录
 
 - [界面与主题](#ui) (4192)
-- [会话与记忆](#session) (4030)
+- [会话与记忆](#session) (4031)
 - [Agent 与工作流](#agent) (2567)
 - [工具与集成](#tools) (1908)
 - [开发与输入](#dev) (1048)
@@ -8256,6 +8256,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-qqbot](https://github.com/belowthetree/dsh-qqbot) QQ official bot bridge for DeepSeek Harness: /qqbot command, bound-session routing, QQ-sid ⭐ 0 ⬇ 0 · 未验证
 - [Session Context Limit](https://github.com/derrickcyt/dsh-session-context-limit) 把上下文窗口和单次输出放在模型菜单里一起管：按会话选择、按模型校验、低于当前用量时给出压缩引导；默认窗口与模型原生能力分开，1M 窗口仍可按需选择。 ⭐ 0 ⬇ 0 · v1.2.3
 - [SideChat Plus](https://github.com/leliu/dsh-sidechat-plus) 在 DeepSeek Harness 中追溯分支、打开侧聊、引用历史消息，查看跨会话投递与回信。 ⭐ 0 ⬇ 0
+- [会话翻译模式](https://github.com/lijian-fighting/dsh-translation-mode) 通过输入栏按钮选择十种语言对之一，使用当前会话模型在中文和所选语言之间互译。 ⭐ 0 ⬇ 0
 
 ## Agent 与工作流
 
