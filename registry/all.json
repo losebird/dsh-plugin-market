@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:45:07.346Z",
+  "updatedAt": "2026-12-24T12:45:49.452Z",
   "items": [
     {
       "id": "rea-agents",
@@ -58168,36 +58168,6 @@
       "source": "auto",
       "auto": true,
       "category": "tools"
-    },
-    {
-      "id": "dsh-image-video",
-      "name": "dsh-image-video",
-      "type": "bundle",
-      "package": "dsh-image-video",
-      "repo": "ihero3/dsh-image-video",
-      "githubId": 1340412536,
-      "spec": "github:ihero3/dsh-image-video#v1.1.5",
-      "version": "v1.1.5",
-      "releaseCheckedAt": "2026-12-23T11:49:33.031Z",
-      "author": {
-        "name": "ihero3",
-        "url": "https://github.com/ihero3"
-      },
-      "description": "DeepSeek Harness 插件：文生图/图生图与文生/图生视频工具，支持 Threevideo / 万象 wanx / MiniMax / Seedance2.5 服务商、凭证缝引用、媒体模式注入、异步轮询与 UI-only 图片预览",
-      "tags": [],
-      "license": "MIT",
-      "downloads": 0,
-      "stars": 12,
-      "releasedAt": "2026-12-18T08:28:03Z",
-      "topicSourced": false,
-      "verified": true,
-      "install": {
-        "method": "dsh-plugin-add",
-        "source": "readme"
-      },
-      "source": "auto",
-      "auto": true,
-      "category": "ui"
     },
     {
       "id": "dsh-vision-opencode",
@@ -374328,6 +374298,36 @@
         "source": "readme"
       },
       "status": "unavailable"
+    },
+    {
+      "id": "dsh-image-video",
+      "name": "dsh-image-video",
+      "type": "bundle",
+      "repo": "ihero3/dsh-image-video",
+      "spec": "dsh-image-video",
+      "description": "DeepSeek Harness 的图片与视频创作工作台：文生图 / 图生图、文生视频 / 图生视频，语音合成与语音克隆，含项目、分镜、专业工作流画布、时间轴精剪与导出。",
+      "license": "MIT",
+      "author": {
+        "name": "ihero3",
+        "url": "https://github.com/ihero3"
+      },
+      "version": "1.1.4",
+      "category": "tools",
+      "tags": [
+        "image",
+        "video",
+        "image-generation",
+        "video-generation",
+        "tts",
+        "voice-clone",
+        "timeline",
+        "storyboard"
+      ],
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
     },
     {
       "id": "dsh-report-ledger",

@@ -17,10 +17,10 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 
 ## 目录
 
-- [界面与主题](#ui) (4194)
+- [界面与主题](#ui) (4193)
 - [会话与记忆](#session) (4028)
 - [Agent 与工作流](#agent) (2566)
-- [工具与集成](#tools) (1905)
+- [工具与集成](#tools) (1906)
 - [开发与输入](#dev) (1048)
 - [通信与移动](#comm) (697)
 - [安全与权限](#auth) (867)
@@ -360,7 +360,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-luotianyi-skin](https://github.com/lty-hongsejinwei/dsh-luotianyi-skin) 洛天依 (Luo Tianyi) theme skin for the DeepSeek Harness Web GUI — balloon-summer wallpaper, s ⭐ 12 ⬇ 0 · 手动安装
 - [dsh-theme-eva](https://github.com/nerv-base/dsh-theme-eva) EVA Unit-01 / Unit-02 themes for DeepSeek Harness, switchable live: entry-plug boot cinema ⭐ 12 ⬇ 535 · git clone · v0.3.0
 - [dsh-lumatide](https://github.com/Xintao-H/dsh-lumatide) LumaTide · 光汐，为 DeepSeek Harness 提供四套配色、动态极光、字符涟漪和模型推理档位记忆。 ⭐ 12 ⬇ 117 · 手动安装 · v0.3.6
-- [dsh-image-video](https://github.com/ihero3/dsh-image-video) DeepSeek Harness 插件：文生图/图生图与文生/图生视频工具，支持 Threevideo / 万象 wanx / MiniMax / Seedance2.5 服务商、 ⭐ 12 ⬇ 0 · v1.1.5
 - [dsh-paperlab](https://github.com/maple-pwn/paperlab) DeepSeek Harness bundle for PaperLab: an Overleaf-style workbench where you annotate a ren ⭐ 12 ⬇ 0 · v0.1.0
 - [dsh-video-studio-skill](https://github.com/znlgis/dsh-video-studio-skill) Video Studio skill plugin for DeepSeek Harness: proposal-first, zero-template code-generat ⭐ 12 ⬇ 0 · 手动安装 · v4.1.0
 - [dsh-network-proxy](https://github.com/kriskite/dsh-network-proxy) DeepSeek Harness plugin to manage network proxy (system / manual / direct) with a live set ⭐ 12 ⬇ 0 · 手动安装
@@ -11930,6 +11929,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-local-project](https://github.com/0xKcyzz/dsh-local-project) DSH plugin: import a local folder as a server workspace and sync DSH changes back to local ⭐ 1 ⬇ 0
 - [deepseek-harness-plugins](https://github.com/meliodascz89/deepseek-harness-plugins) Community plugins for DeepSeek Harness: local-vision (Ollama image description) and claude ⭐ 1 ⬇ 0 · 未验证
 - [dsh-plugins-workspace](https://github.com/SisyphusSQ/dsh-plugins) A monorepo for composable DeepSeek Harness (DSH) plugins. ⭐ 1 ⬇ 0 · 未验证 · 手动安装 · v0.1.0
+- [dsh-image-video](https://github.com/ihero3/dsh-image-video) DeepSeek Harness 的图片与视频创作工作台：文生图 / 图生图、文生视频 / 图生视频，语音合成与语音克隆，含项目、分镜、专业工作流画布、时间轴精剪与导出。 ⭐ 0 ⬇ 0 · 1.1.4
 - [dsh-saturn-ctf](https://github.com/shizuki-mio/dsh-saturn-ctf) 把 CTF / 渗透测试请求自动派发给本机 Saturn 运行时（ctf@1，Docker 沙箱），在侧边栏终端实时显示进度，并把结果回报到会话。 ⭐ 0 ⬇ 0 · v0.3.4
 - [Agent 交互式终端](https://github.com/AyanamiiiRei/agent-interactive-terminal) 让 Agent 和人共用一个真正的 PTY 终端：屏幕投影、按键、等待条件，以及协作、只读、隔离三档访问权限。 ⭐ 0 ⬇ 0
 - [dsh-3d-model-viewer](https://github.com/lishLRF/dsh-3d-model-viewer) 在 DSH Web 界面查看 OBJ/STL/STEP 三维模型，并转译为标准化、LLM 可读的 JSON（含语义分析），一键发送给 AI。 ⭐ 0 ⬇ 0 · v0.1.1
