@@ -1,0 +1,26 @@
+{
+  "id": "dsh-report-ledger",
+  "name": "DSH Report Ledger",
+  "type": "bundle",
+  "package": "dsh-report-ledger",
+  "repo": "stone-brick/dsh-report-ledger",
+  "spec": "dsh-report-ledger",
+  "version": "0.2.10",
+  "description": "面向 DSH 多代理长期协作的可追溯本地账本：持久化交接、明确的回执与结案、共写与可追踪修订、会话交接和汇报时间线，让跨会话工作可接续、可核验。",
+  "longDescription": "## 长期协作的可靠性账本\n\n`dsh-report-ledger` 为 DSH 增加持久化的代理间汇报机制，减少长期多代理协作中的交接遗漏、状态误判与上下文断裂，让任务跨会话、跨代理、跨上下文之后仍可接续、可核验。\n\n任务持续数天、拆给多个代理，或经历会话重启和上下文压缩后，协作事实容易在多轮交接中逐步失真。本插件将任务交代、结果回传、协作修订与结案写入本机账本：摘要进入模型上下文，完整正文按需读取，每次操作追加到传递路径。\n\n## 它如何减少差错\n\n- **交付中断**：汇报先持久化到本机账本；收件方恢复会话后自动补投，未完成的交付继续保持待投递状态，状态由账本重新推导。\n- **状态误判**：已送达、已读、已回执、已结案分别记录；回执表示确认收到，结案表示事项结束，二者不能互相替代。\n- **上下文断裂**：完整汇报和传递路径保存在本机磁盘，模型上下文只保留有界摘要，需要细节时按需读取原文。\n- **修订失真**：共写以独立章节追加并计入共同作者；修正记录改前改后的字段值，或追加修订段并记入传递路径，不静默改写协作历史。\n- **结案遗漏**：结案是明确的状态而不是锁；结案后出现贡献、主送、抄送、转呈或修正时，自动重开并留下记录。\n- **交接脱节**：会话退役时可将未结汇报、待送达投递与账本资产整体移交给继任者，不依赖原会话继续存在。\n- **故障不可见**：只读诊断 `report_check` 核对摘要与传递路径；投递诊断区分未驻留、已到达但未取用、已进入会话历史、记录到达但历史缺失等情况，并列出持续失败的投递。\n\n这些机制不能替代代理本身的判断，也不能保证协作过程绝不出现错误；它们用于避免遗漏、误判与记忆断层在长期协作中无人察觉地累积。\n\n## 界面与工作区\n\n- **「汇报」标签页**：Web profile 会话头部的时间线视图，可查看当前会话树或全部汇报的状态、正文与传递路径。\n- **汇报画布**：右侧栏的拓扑视图，以卡片和连线展示代理之间的汇报关系。\n- 写操作统一通过模型工具完成，界面只提供只读视图。工作区（独立 git 检出）功能默认关闭，可按配置启用。\n\n## 数据与边界\n\n账本保存在本机 `$DSH_HOME/report-ledger/`（可用 `DSH_REPORT_LEDGER_ROOT` 覆盖），不上传任何地方。浏览器通过受 DSH 宿主认证保护的 loopback GET 只读端点读取；写操作只经模型工具。投递为 at-least-once，写操作在单进程内串行化，跨进程共享同一账本不在当前保证内。\n\n## 安装与要求\n\n要求 DSH ≥ 0.2.3 且 < 0.4.0、Node.js 20 及以上。Web profile 安装：\n\n```sh\ndsh plugin --profile web add dsh-report-ledger\n```\n\n安装后重启 profile。卸载使用 `dsh plugin --profile web remove dsh-report-ledger`。",
+  "tags": [
+    "multi-agent",
+    "collaboration",
+    "audit-trail",
+    "report-ledger",
+    "timeline",
+    "local-first"
+  ],
+  "category": "agent",
+  "license": "MIT",
+  "author": {
+    "name": "stone-brick",
+    "url": "https://github.com/stone-brick"
+  },
+  "source": "curated"
+}
