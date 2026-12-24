@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19160** 个插件 · **18251** 个可一键安装
+**19162** 个插件 · **18253** 个可一键安装
 
 安装市场：
 
@@ -20,7 +20,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [界面与主题](#ui) (4194)
 - [会话与记忆](#session) (4028)
 - [Agent 与工作流](#agent) (2566)
-- [工具与集成](#tools) (1903)
+- [工具与集成](#tools) (1905)
 - [开发与输入](#dev) (1047)
 - [通信与移动](#comm) (697)
 - [安全与权限](#auth) (867)
@@ -2238,7 +2238,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-auto-review-model-select](https://github.com/GT-610/dsh-auto-review-model-select) Route DeepSeek Harness Auto review to a chosen model, normalize its decision output, and l ⭐ 1 ⬇ 0
 - [dsh-approval-review](https://github.com/LAwLi3tCoding/dsh-approval-review) Codex-style auto-approval for DeepSeek Harness. An independent reviewer decides allow/deny ⭐ 1 ⬇ 0 · v0.5.1
 - [dsh-auth-refresh](https://github.com/r56661828-cloud/dsh-auth-refresh) Secure one-click relogin for the DSH web UI: a Service Worker catches 401 navigations and  ⭐ 1 ⬇ 0
-- [dsh-saturn-ctf](https://github.com/shizuki-mio/dsh-saturn-ctf) DeepSeek Harness bundle: auto-dispatch CTF and pentest requests to the local Saturn runtim ⭐ 1 ⬇ 3 · v0.3.4
 - [dsh-slowmist-security-guard](https://github.com/wjl906/dsh-slowmist-security-guard) SlowMist Agent Security guard for the DeepSeek Harness (DSH/Cordis plugin): reviews extern ⭐ 1 ⬇ 0 · 手动安装
 - [dsh-feishu-client](https://github.com/cube-ai/dsh-feishu-client) DSH飞书客户端：1）用户（人）通过本插件提供UI访问远端智能体；2）本地DSH通过调用本插件提供工具访问远端智能体。支持的远端智能体包括且不限于：DSH、OpenClaw、Wor ⭐ 1 ⬇ 0
 - [dsh-ssh-workspaces](https://github.com/czp0312/dsh-ssh-workspace) SSH, WSL and Docker projects in the native DSH sidebar, with lightweight/full modes and se ⭐ 1 ⬇ 0
@@ -4225,6 +4224,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-ocgo-quota](https://github.com/fuzz1og/dsh-ocgo-quota) OpenCode Go usage floating widget for the DeepSeek Harness Web UI: a bottom-right overlay  ⭐ 0 ⬇ 0 · 未验证
 - [dsh-workbench](https://github.com/doebkblcya/dsh-workbench) DSH Web GUI right-side workbench plugin: a VS Code-style single right panel with Files/Git ⭐ 0 ⬇ 0
 - [dsh-settings-mcp-skills](https://github.com/w123456789zy/dsh-settings-mcp-skills) MCP Servers and Skills settings pages for the dsh web UI: mounts the official DeepSeek too ⭐ 0 ⬇ 0
+- [项目相册 · Project Gallery](https://github.com/dongsheng123132/dsh-project-gallery) 按项目把会话附件、生成或交付的图片和项目目录里的图收进侧栏相册；灯箱会在图片旁展示它出自哪次对话、当时让 AI 做了什么。 ⭐ 0 ⬇ 0 · 0.1.12
 
 ## 会话与记忆
 
@@ -11930,6 +11930,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-local-project](https://github.com/0xKcyzz/dsh-local-project) DSH plugin: import a local folder as a server workspace and sync DSH changes back to local ⭐ 1 ⬇ 0
 - [deepseek-harness-plugins](https://github.com/meliodascz89/deepseek-harness-plugins) Community plugins for DeepSeek Harness: local-vision (Ollama image description) and claude ⭐ 1 ⬇ 0 · 未验证
 - [dsh-plugins-workspace](https://github.com/SisyphusSQ/dsh-plugins) A monorepo for composable DeepSeek Harness (DSH) plugins. ⭐ 1 ⬇ 0 · 未验证 · 手动安装 · v0.1.0
+- [dsh-saturn-ctf](https://github.com/shizuki-mio/dsh-saturn-ctf) 把 CTF / 渗透测试请求自动派发给本机 Saturn 运行时（ctf@1，Docker 沙箱），在侧边栏终端实时显示进度，并把结果回报到会话。 ⭐ 0 ⬇ 0 · v0.3.4
 - [Agent 交互式终端](https://github.com/AyanamiiiRei/agent-interactive-terminal) 让 Agent 和人共用一个真正的 PTY 终端：屏幕投影、按键、等待条件，以及协作、只读、隔离三档访问权限。 ⭐ 0 ⬇ 0
 - [dsh-3d-model-viewer](https://github.com/lishLRF/dsh-3d-model-viewer) 在 DSH Web 界面查看 OBJ/STL/STEP 三维模型，并转译为标准化、LLM 可读的 JSON（含语义分析），一键发送给 AI。 ⭐ 0 ⬇ 0 · v0.1.1
 - [桌面自动识图与可插拔 OCR](https://github.com/huanglihome1996-rgb/dsh-desktop-tool-ocr) 视觉模型原图直传，非视觉模型自动识别图片后回答；支持本地 nbocr、自定义 OCR 命令与显式启用的 OpenAI-compatible 视觉 API。 ⭐ 0 ⬇ 0 · v0.2.0
@@ -12731,6 +12732,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-plugin-browser-use](https://github.com/coderdailyone/dsh-plugin-browser-use) Browser-automation tools for DeepSeek Harness (dsh): Chromium via playwright-core behind a ⭐ 0 ⬇ 0
 - [dsh-app-launcher](https://github.com/Alvin-Somedo/dsh-app-launcher) Open the DSH Web GUI in a dedicated browser app window; closing the window shuts down DSH  ⭐ 0 ⬇ 0
 - [dsh-show-diff](https://github.com/kaiarvin/dsh-show-diff) Expanded color-coded diff tool cards for the edit/write tools ⭐ 0 ⬇ 0 · 未验证 · 手动安装 · v0.1.0
+- [Skydive 桌面语音与 Computer Use 搭档](https://github.com/bandageok1223/dsh-skydive) DeepSeek Harness 的开源桌面语音与 Computer Use 搭档：用悬浮玻璃输入栏说话或打字、圈选屏幕区域，并将意图交给可验证的桌面操作。 ⭐ 0 ⬇ 0 · 1.7.4
 
 ## 开发与输入
 
