@@ -4,7 +4,7 @@
 
 > 数据文件：`registry/all.json`（上架新插件见 `docs/SUBMIT.md`）。
 
-**19165** 个插件 · **18256** 个可一键安装
+**19166** 个插件 · **18257** 个可一键安装
 
 安装市场：
 
@@ -19,7 +19,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 
 - [界面与主题](#ui) (4193)
 - [会话与记忆](#session) (4029)
-- [Agent 与工作流](#agent) (2567)
+- [Agent 与工作流](#agent) (2568)
 - [工具与集成](#tools) (1906)
 - [开发与输入](#dev) (1048)
 - [通信与移动](#comm) (697)
@@ -10826,6 +10826,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-scientific](https://github.com/Hongcheng-LI/dsh-scientific) Scientific computing plugin suite for DeepSeek Harness: literature (Zotero), molecular doc ⭐ 0 ⬇ 0 · 未验证
 - [dsh-okx-skill-hub](https://github.com/kongyecn-wq/dsh-okx-skill-hub) OKX agent-skills 官方技能适配 DeepSeek Harness (DSH) 技能库：skills 目录 + dsh-plugin 双通道安装 ⭐ 0 ⬇ 0
 - [challenge-project-methodology](https://github.com/hlxstc-create/challenge-project-methodology) A battle-tested methodology for high-difficulty AI-agent projects: grading gates, evidence ⭐ 0 ⬇ 0 · 未验证 · 手动安装
+- [Mesh Shared Agent · 多地共享个人 Agent](https://github.com/SongXihao-Alan/mesh-shared-agent) 在自己的多台电脑之间接续同一段对话，让获准设备使用本机模型和资料完成任务，共享长期记忆、性格和工作偏好。 ⭐ 0 ⬇ 0
 
 ## 工具与集成
 
