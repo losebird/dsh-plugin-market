@@ -9646,7 +9646,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [routinekit](https://github.com/sjh9714/routinekit) Turn successful agent tool calls into reviewed, parameterized routines you can actually re ⭐ 1 ⬇ 10 · v0.2.0
 - [dsh-token2biq](https://github.com/SSRYLJRSS/dsh-token2biq) Token 2b IQ — a multi-agent orchestration controller for DeepSeek Harness: tiers, receipts ⭐ 1 ⬇ 488 · 手动安装 · v0.9.1
 - [dacw](https://github.com/stmcw1/DACW) Defensive Agent Coding Workflow (DACW) as a DSH Host plugin: an AI writer proposes code, a ⭐ 1 ⬇ 534 · 手动安装 · v2.0.2
-- [dsh-report-ledger](https://github.com/stone-brick/dsh-report-ledger) Report-and-ledger plugin for DSH: front-matter 汇报 as the first-class agent-to-agent intera ⭐ 1 ⬇ 28 · v0.2.10
 - [dsh-complex-project-preset](https://github.com/sueqet/dsh-complex-project-preset) 复杂项目模式 preset for DeepSeek Harness: the standard tool stack plus a four-document policy, d ⭐ 1 ⬇ 2 · v1.0.1
 - [dsh-collab-dev](https://github.com/sxwer001/dsh-collab-dev) Plan architecture, delegate independent coding tasks, verify and review with native DSH Ag ⭐ 1 ⬇ 2.5k · v1.0.1
 - [dsh-dont-stop](https://github.com/TCY07/dsh-dont-stop) Keeps an agent working continuously over long stretches: set a deadline, and if it finishe ⭐ 1 ⬇ 0
@@ -9915,6 +9914,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-answer-sound](https://github.com/zl99103/dsh-answer-sound) Agent answer sound effects for DeepSeek Harness web: play start/done/error tones on answer ⭐ 1 ⬇ 0
 - [dsh-win-fable-report](https://github.com/L-xx1/dsh-win-fable-report) Fable级且及时总结模式：基于 dsh-anchored-standard 的 Windows 工具调用增强 agent preset ⭐ 1 ⬇ 0 · 未验证 · git clone
 - [ag-dsh-coding-plugins](https://github.com/AlphaGodzilla/ag-dsh-coding-plugins) DeepSeek Harness (DSH) coding-plugins monorepo: independent TypeScript plugin packages und ⭐ 1 ⬇ 0 · 未验证 · 手动安装
+- [DSH Report Ledger](https://github.com/stone-brick/dsh-report-ledger) 面向 DSH 多代理长期协作的可追溯本地账本：持久化交接、明确的回执与结案、共写与可追踪修订、会话交接和汇报时间线，让跨会话工作可接续、可核验。 ⭐ 0 ⬇ 0 · 0.2.10
 - [自动模型切换](https://github.com/lis212-cloud/dsh-auto-model-fallback) 模型额度耗尽（QUOTA / ACCOUNT_QUOTA）时自动切到备用 provider 并重试当前请求，Agent 任务不中断。 ⭐ 0 ⬇ 0 · v1.0.1
 - [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) Second-model AI auto-review on the DSH approval chain: a read-only reviewer subagent retur ⭐ 0 ⬇ 0
 - [dsh-hooks-pack](https://github.com/chenzhi-clude/dsh-hooks-pack) One-click Claude Code & Codex hooks for DeepSeek Harness: auto-discovers your existing ~/. ⭐ 0 ⬇ 0
