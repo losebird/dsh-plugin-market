@@ -1686,7 +1686,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-session-grove](https://github.com/momijijin/dsh-session-grove) A free-form grouping layer for the DSH Desktop sidebar: assign sessions from different wor ⭐ 1 ⬇ 110 · v0.5.0-beta.2
 - [dsh-htmlui](https://github.com/mostkia/dsh-htmlui) HTML session UI for DeepSeek Harness: the agent authors HTML/CSS/JS, the plugin renders it ⭐ 1 ⬇ 0
 - [dsh-haloflux-orbit](https://github.com/MOUboy/dsh-haloflux-orbit) HALOFLUX ORBIT — a sidebar page that visualizes every session as a node on a halo ring, so ⭐ 1 ⬇ 238 · 手动安装 · v0.2.1
-- [dsh-ui-enhance](https://github.com/moyuer233/dsh-ui-enhance) DSH 界面增强：工作区分组、可折叠图标栏、滚动自适应的小图标常驻导航、悬浮会话面板、子智能体实时工作步骤、电脑操作应用名扫光、随机点阵鲸鱼、动效与流式墨迹，并集成 DeepSee ⭐ 1 ⬇ 0 · v2.6.10
 - [dsh-chat-switch](https://github.com/Muhan-Q/dsh-chat-switch) Chat ⇄ Harness switch in the DSH sidebar with a chat.deepseek.com bridge ⭐ 1 ⬇ 0 · v0.2.12
 - [dsh-synced-tabs](https://github.com/mujiannan/dsh-synced-tabs) Start a DSH session on your phone, pick it up on your laptop: one shared tab set of open s ⭐ 1 ⬇ 0 · v0.4.2
 - [dsh-page-reload](https://github.com/mymofo/dsh-page-reload) 在会话标题栏图标组里加一个「刷新」按钮：重新加载当前界面并重新连接 Host，重新拉取会话列表、工作区与设置等前端状态。不会重启 Host；未提交内容可能丢失。 ⭐ 1 ⬇ 0 · 手动安装 · v1.0.6
@@ -2461,6 +2460,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [deepseek-chat](https://github.com/MarSuero/deepseek-chat-obsidian) Obsidian sidebar chat powered by DeepSeek Harness (dsh) ⭐ 1 ⬇ 0 · 未验证 · git clone · v0.1.1
 - [auth-gate](https://github.com/javaxiaov/deepseek-herness-login) Login gate + account settings for the DeepSeek Harness web UI. Host persists account/passw ⭐ 1 ⬇ 0 · 手动安装
 - [dsh-client-ui-m3-theme](https://github.com/DarkskyX15/dsh-client-ui-m3-theme) Material 3 theme plugin for DeepSeek Harness: full M3 token mapping (light/dark palettes w ⭐ 1 ⬇ 0 · 未验证 · 手动安装
+- [DSH 界面增强](https://github.com/moyuer233/dsh-ui-enhance) 面向 DeepSeek Harness 的界面与用量增强插件：分组与拖拽工作区、树形会话层级、图标折叠导航、悬浮会话面板、随机点阵鲸鱼、流式文字渐入，以及 DeepSeek 余额与 ⭐ 0 ⬇ 0 · 2.6.1
 - [DSH Background · 多区域背景](https://github.com/flora-ari/dsh-background) 为全局、聊天和侧边栏设置独立图片背景，支持图库轮播、透明度与按比例缩放。 ⭐ 0 ⬇ 0 · v0.2.2
 - [dsh-projects](https://github.com/WenhongPan/dsh-projects) Project and session organization for DeepSeek Harness: multi-folder projects, attention su ⭐ 0 ⬇ 0 · v0.3.0-alpha.1
 - [提示词改写](https://github.com/huaguoxingkong/dsh-prompt-rewriter) 在输入框旁加一个按钮，把草稿原地改写成目标、格式、约束齐全的可执行提示词；支持规则集就地切换，不发送、不弹预览窗，可按 Ctrl+Z 还原。 ⭐ 0 ⬇ 0 · v1.10.2
