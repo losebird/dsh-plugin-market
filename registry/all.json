@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:48:04.299Z",
+  "updatedAt": "2026-12-24T12:48:36.519Z",
   "items": [
     {
       "id": "rea-agents",
@@ -634016,6 +634016,31 @@
       "author": {
         "name": "SongXihao-Alan",
         "url": "https://github.com/SongXihao-Alan"
+      },
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
+    },
+    {
+      "id": "dsh-sidechat-plus",
+      "name": "SideChat Plus",
+      "type": "bundle",
+      "repo": "leliu/dsh-sidechat-plus",
+      "spec": "https://github.com/leliu/dsh-sidechat-plus/releases/download/v0.2.0/dsh-sidechat-plus-0.2.0.tgz",
+      "description": "在 DeepSeek Harness 中追溯分支、打开侧聊、引用历史消息，查看跨会话投递与回信。",
+      "longDescription": "Trace branches, open side conversations, quote history and track messages and replies across sessions in DeepSeek Harness.\n\nTested on macOS with DeepSeek Harness Desktop 0.3.0-rc.1. The standalone bundle reuses official SideChat, session query and session control. The macOS installer can add missing providers. Check /sideplus after installation.\n\n读取会话记录，可引用文本文件并通过官方工具投递消息。正文可能由目标会话的模型服务处理。无需另填 API Key，无需浏览器登录。创建工作树会执行本机 Git 并写入文件。可选安装程序会修改 Desktop 配置，并可能联网下载官方组件。",
+      "tags": [
+        "sidechat",
+        "handoff",
+        "git-worktree"
+      ],
+      "category": "session",
+      "license": "MIT",
+      "author": {
+        "name": "leliu",
+        "url": "https://github.com/leliu"
       },
       "source": "curated",
       "verified": true,
