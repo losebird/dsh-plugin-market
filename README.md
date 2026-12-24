@@ -19,8 +19,8 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 
 - [界面与主题](#ui) (4193)
 - [会话与记忆](#session) (4029)
-- [Agent 与工作流](#agent) (2566)
-- [工具与集成](#tools) (1906)
+- [Agent 与工作流](#agent) (2567)
+- [工具与集成](#tools) (1905)
 - [开发与输入](#dev) (1048)
 - [通信与移动](#comm) (697)
 - [安全与权限](#auth) (867)
@@ -9914,6 +9914,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-answer-sound](https://github.com/zl99103/dsh-answer-sound) Agent answer sound effects for DeepSeek Harness web: play start/done/error tones on answer ⭐ 1 ⬇ 0
 - [dsh-win-fable-report](https://github.com/L-xx1/dsh-win-fable-report) Fable级且及时总结模式：基于 dsh-anchored-standard 的 Windows 工具调用增强 agent preset ⭐ 1 ⬇ 0 · 未验证 · git clone
 - [ag-dsh-coding-plugins](https://github.com/AlphaGodzilla/ag-dsh-coding-plugins) DeepSeek Harness (DSH) coding-plugins monorepo: independent TypeScript plugin packages und ⭐ 1 ⬇ 0 · 未验证 · 手动安装
+- [监工鞭策插件](https://github.com/caseclose/dsh-whip-supervisor) 当主模型只思考、调工具而不输出用户可见正文时，由独立监工模型动态生成一句话中文催促并通过 agent.steer() 温和注入。 ⭐ 0 ⬇ 0 · 0.2.0
 - [DSH Report Ledger](https://github.com/stone-brick/dsh-report-ledger) 面向 DSH 多代理长期协作的可追溯本地账本：持久化交接、明确的回执与结案、共写与可追踪修订、会话交接和汇报时间线，让跨会话工作可接续、可核验。 ⭐ 0 ⬇ 0 · 0.2.10
 - [自动模型切换](https://github.com/lis212-cloud/dsh-auto-model-fallback) 模型额度耗尽（QUOTA / ACCOUNT_QUOTA）时自动切到备用 provider 并重试当前请求，Agent 任务不中断。 ⭐ 0 ⬇ 0 · v1.0.1
 - [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) Second-model AI auto-review on the DSH approval chain: a read-only reviewer subagent retur ⭐ 0 ⬇ 0
@@ -11442,7 +11443,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-note-to-learn](https://github.com/shiyan688/dsh-note-to-learn) Capture web and PDF excerpts, ask AI about selections, and save replies in editable DeepSe ⭐ 2 ⬇ 39 · 手动安装 · v0.3.0
 - [dsh-plugin-book-deconstruct](https://github.com/zmz123612/dsh-plugin-book-deconstruct) dsh-plugin — 书籍拆解：/dsh-plugin-book-deconstruct slash + dsh-plugin-book-deconstruct tool fo ⭐ 2 ⬇ 0
 - [dsh-research-suite](https://github.com/xuzhecomeon/dsh-research-suite) 科研全流程 DSH 插件（v4.3.1）：识别到科研诉求自动接管，12 份融合 SOP + 16 个工具，把 577 条科研技能逐条判定后融合成 117 张能力卡 + 577 条可 ⭐ 2 ⬇ 9 · 手动安装 · v4.3.1
-- [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) A DeepSeek Harness host-only plugin: a separate supervisor model nudges the main model int ⭐ 2 ⬇ 25 · 手动安装 · v0.2.1
 - [dsh-bmad-method](https://github.com/ph1996-cn/dsh-BMAD-Method) BMAD-Method 受控桥接插件：在 dsh 内列出 / 开关 / 更新 BMAD 模块，模块开关状态写入 profile 的 cordis.patch.yml ⭐ 2 ⬇ 0 · 手动安装 · v0.2.5
 - [dsh-git-tools](https://github.com/Shyboy0499/dsh-git-tools) Local git tools for DeepSeek Harness: git_status, git_diff, git_log, git_commit ⭐ 2 ⬇ 0
 - [dsh-mishu](https://github.com/AIcivilization/dsh-mishu) A secretary in DeepSeek Harness that watches, remembers and gets things done: GitHub, mail ⭐ 2 ⬇ 0
