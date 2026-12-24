@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T12:50:01.298Z",
+  "updatedAt": "2026-12-24T12:50:32.369Z",
   "items": [
     {
       "id": "rea-agents",
@@ -75708,45 +75708,6 @@
       "source": "auto",
       "auto": true,
       "category": "other"
-    },
-    {
-      "id": "dsh-plugin-call-me",
-      "name": "dsh-plugin-call-me",
-      "type": "bundle",
-      "package": "dsh-plugin-call-me",
-      "repo": "radres/dsh-plugin-call-me",
-      "githubId": 1334224595,
-      "spec": "github:radres/dsh-plugin-call-me#v0.1.4",
-      "version": "v0.1.4",
-      "releaseCheckedAt": "2026-12-19T11:02:17.403Z",
-      "author": {
-        "name": "radres",
-        "url": "https://github.com/radres"
-      },
-      "description": "Your DeepSeek Harness agent rings your actual phone. It asks out loud, you answer out loud, and what you said steers the run.",
-      "tags": [
-        "agent",
-        "callkit",
-        "dsh-external",
-        "human-in-the-loop",
-        "ios",
-        "notifications",
-        "phone-call",
-        "voice"
-      ],
-      "license": "MIT",
-      "downloads": 1,
-      "stars": 8,
-      "releasedAt": "2026-12-05T00:20:49Z",
-      "topicSourced": false,
-      "verified": true,
-      "install": {
-        "method": "dsh-plugin-add",
-        "source": "readme"
-      },
-      "source": "auto",
-      "auto": true,
-      "category": "agent"
     },
     {
       "id": "dsh-pdf-translator",
@@ -374268,6 +374229,30 @@
         "source": "readme"
       },
       "status": "unavailable"
+    },
+    {
+      "id": "dsh-plugin-call-me",
+      "name": "dsh-plugin-call-me",
+      "type": "bundle",
+      "repo": "radres/dsh-plugin-call-me",
+      "spec": "https://github.com/radres/dsh-plugin-call-me/releases/download/v0.1.4/dsh-plugin-call-me-0.1.4.tgz",
+      "description": "Your DSH agent rings your own phone through the paid /call-me app, reads its question aloud and gets the spoken answer back as text; it can also text you. Everything goes through our hosted service (callmemcp.com/aiphone), no self-host: call and message text, turn-end summaries if you enable them, and the tool name in approval notices (on by default, approval.mode: off stops it). Turn-end summaries and inbound messages are off by default. With approval.mode: answer, a spoken yes allows that tool call.",
+      "category": "comm",
+      "tags": [
+        "phone",
+        "voice",
+        "notifications"
+      ],
+      "license": "MIT",
+      "author": {
+        "name": "radres",
+        "url": "https://github.com/radres"
+      },
+      "source": "curated",
+      "verified": true,
+      "install": {
+        "method": "dsh-plugin-add"
+      }
     },
     {
       "id": "dsh-whip-supervisor",

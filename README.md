@@ -19,10 +19,10 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 
 - [界面与主题](#ui) (4193)
 - [会话与记忆](#session) (4030)
-- [Agent 与工作流](#agent) (2568)
+- [Agent 与工作流](#agent) (2567)
 - [工具与集成](#tools) (1907)
 - [开发与输入](#dev) (1048)
-- [通信与移动](#comm) (697)
+- [通信与移动](#comm) (698)
 - [安全与权限](#auth) (867)
 - [技能与扩展](#skills) (426)
 - [市场与发现](#market) (1151)
@@ -8720,7 +8720,6 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-plugin-academic-writing](https://github.com/863683348/dsh-plugin-academic-writing) Academic writing toolkit for DeepSeek Harness agents: paper outlines, title/abstract skele ⭐ 8 ⬇ 0
 - [dsh-cite](https://github.com/STARDUSTLC666/dsh-cite) DeepSeek Harness 学术引文工作台与 6 个 AI 智能体工具：默认「文献引力星图」支持拖拽/指针锚点滚轮缩放、悬停关系提示、500 篇无重叠排布与悬浮 Zettel ⭐ 8 ⬇ 1 · v0.15.0
 - [dsh-browser-plus](https://github.com/ParticleLight/dsh-browser-plus) Enhanced shared browser for DeepSeek Harness: one visible window with isolated task views, ⭐ 8 ⬇ 4.1k · v0.5.2
-- [dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) Your DeepSeek Harness agent rings your actual phone. It asks out loud, you answer out loud ⭐ 8 ⬇ 1 · v0.1.4
 - [dsh-wuyun-liuqi](https://github.com/dhicoc/dsh-wuyun-liuqi) 五运六气（运气学）AI Agent 技能包，封装为 DeepSeek Harness（dsh）Cordis 插件：干支推算、病机分析、经典文献、思想解读与自进化。 ⭐ 8 ⬇ 0
 - [dsh-zotero-skill](https://github.com/Eason-0712/dsh-zotero-skill) Zotero skill for DeepSeek Harness: find papers on OpenAlex or Crossref, import Chinese CNK ⭐ 8 ⬇ 0 · 手动安装 · v0.6.0
 - [mattpocock-skills-dsh-zh](https://github.com/gongyijie85/mattpocock-skills-dsh-zh) Matt Pocock 技能中文版 for DeepSeek Harness: 25 个技能(grilling、writing-for-agents、wait-what、TDD、c ⭐ 8 ⬇ 7 · v0.1.1
@@ -14171,6 +14170,7 @@ dsh web   # 重启后侧栏 Settings 旁常驻「插件市场」按钮
 - [dsh-meep](https://github.com/omdsh-dev/dsh-meep) 可自定义的 dsh 桌宠，独立进程运行，默认状态保持安静，关键时刻给与提醒。 ⭐ 1 ⬇ 0 · 未验证 · 手动安装
 - [dsh-voice-kit](https://github.com/aaaadrop/dsh-voice-kit) Voice input (Web Speech API) and read-aloud (speechSynthesis) for the DeepSeek Harness web ⭐ 1 ⬇ 0 · 手动安装
 - [dsh-weixin](https://github.com/Stu-KatoMegumi/dsh-weixin) 微信 iLink 通道与 DSH 的流式智能代理插件 ⭐ 1 ⬇ 0 · 手动安装
+- [dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) Your DSH agent rings your own phone through the paid /call-me app, reads its question alou ⭐ 0 ⬇ 0
 - [DSH Pocket iOS](https://github.com/jqlong17/dsh-pocket-ios) 在 DSH「手机访问」设置页加入 iOS 客户端下载二维码与安装引导，把 DSH Pocket iOS 连接到本机 DSH。 ⭐ 0 ⬇ 0
 - [dsh-toast-log](https://github.com/lvwancong/dsh-toast-log) Toast 留痕铃铛：一闪而过的提示全部进可回看面板（IDEA Event Log 式）。网页 toast + Windows 系统通知双通道合并，侧栏铃铛 + 未读角标，SSE  ⭐ 0 ⬇ 0 · v0.1.7
 - [DeepSeek Workbench](https://github.com/gulagala001/dsh-deepseek-workbench) 在 DeepSeek Harness 中使用 DeepSeek 网页聊天、临时侧栏聊天和 API 开放平台，并将网页历史迁移为可继续的 DSH 会话。 ⭐ 0 ⬇ 0
