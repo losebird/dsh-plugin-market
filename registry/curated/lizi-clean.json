@@ -1,0 +1,18 @@
+{
+  "id": "lizi-clean",
+  "name": "会话删除",
+  "type": "bundle",
+  "repo": "LigeLoveRosita/lizi-clean",
+  "spec": "lizi-clean",
+  "description": "在 DSH Desktop 会话菜单中添加「删除」，确认后永久删除单条本地会话日志。",
+  "tags": [
+    "会话管理",
+    "侧栏"
+  ],
+  "category": "session",
+  "license": "MIT",
+  "author": {
+    "name": "LigeLoveRosita",
+    "url": "https://github.com/LigeLoveRosita"
+  }
+}
