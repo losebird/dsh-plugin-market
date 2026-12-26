@@ -1,0 +1,31 @@
+{
+  "id": "dsh-context-aura",
+  "name": "Context Aura · 上下文光晕",
+  "type": "bundle",
+  "repo": "lianmengmu697-source/dsh-context-aura",
+  "spec": "dsh-context-aura",
+  "version": "v0.4.0",
+  "description": "根据当前会话真实上下文占用率，在原生聊天输入框四周呈现墨染、晶化、引力场、潮汐四种自然生长与压缩消退的程序化光晕。",
+  "longDescription": "DSH Context Aura（上下文光晕）将 DeepSeek Harness 当前活动会话的**真实上下文占用率**转换为原生聊天输入框四周自然生长、平滑消退的程序化视觉光晕。\n\n### 四种内置程序化视觉主题（颜色与主题完全独立）\n- **墨染（Ink Diffusion）**：双边界调和距离场（Dual-SDF）+ Domain-Warped 2D fBm 宣纸扩散场与湿边毛细沉淀。\n- **晶化（Crystallization）**：稳定随机种子预生成三级非对称矿物枝晶、半透明晶面与边缘微裂纹，压缩时从尖端逐段消融。\n- **引力场（Gravity Field）**：距离场约束轨道微粒池、低频 Curl 缓流与微弱等势场线。\n- **潮汐（Tidal Flow）**：五层半透明液态丝带、柔化羽边与前沿微光弯月，随上下文涨落推进与退潮。\n\n### 核心特性\n- **真实数据驱动**：直接读取 DSH 官方 `contextPressure` 投影与会话事件（`request/context`、`request/header`、`compaction/start`、`compaction/end`），严格区分当前上下文占用与累计计费 `tokenUsage`，未知数据不伪造 `0%`，多会话完全隔离，兼容 WorkBuddy 等第三方供应商。\n- **产品级设置面板**：内置顶部实时预览（浅/深色切换与压缩模拟）、2×2 真实渲染静态缩略图卡片、6 色精选色板 + 自定义拾色器/HEX、极简/均衡/沉浸三档校准预设，以及非线性响应曲线（`responseGamma`）与脱敏 JSON 配置导入导出。\n- **1M 超大窗口友好**：支持按供应商或模型设置可选的个人视觉参考阈值（例如 `workbuddy/deepseek-v4.1-flash = 100000`），仅缩放视觉压力感知，绝不修改真实模型容量或统计读数。\n- **非侵入式与零隐私读取**：挂载于 `conversation.input.overlay`（`pointer-events: none`、`z-index: -1`），不修改 DSH 核心文件，不拦截中文输入法、光标、附件拖放或快捷键，不读取对话正文与任何凭据，不发送外部网络请求。\n- **轻量低开销**：关闭环境动画后静止期保持 0 次重绘，支持系统与插件级减少动态效果。\n\n已在 Windows Desktop `44.11.5`（`@deepseek-ai/dsh@0.3.0-rc.5`）实机验证，详见 [项目主页](https://github.com/lianmengmu697-source/dsh-context-aura#readme)。",
+  "category": "ui",
+  "tags": [
+    "context",
+    "composer",
+    "aura",
+    "ink",
+    "crystal",
+    "gravity",
+    "tide",
+    "ui"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "lianmengmu697-source",
+    "url": "https://github.com/lianmengmu697-source"
+  },
+  "install": {
+    "method": "dsh-plugin-add",
+    "source": "curated"
+  },
+  "source": "curated"
+}
