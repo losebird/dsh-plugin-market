@@ -1,0 +1,14 @@
+{
+  "id": "tokenrhythm-jev-router",
+  "name": "JEV Router",
+  "type": "bundle",
+  "repo": "TokenRhythm/jev-router",
+  "spec": "https://github.com/TokenRhythm/jev-router/releases/download/v0.1.0/tokenrhythm-dsh-jev-router-0.1.0.tgz",
+  "description": "选择 JEV Auto 后，基元律动 JEV API 按任务复杂度在同一供应商的候选模型中选模。需要有调用权限的付费 API 密钥。",
+  "license": "Apache-2.0",
+  "category": "agent",
+  "author": {
+    "name": "TokenRhythm",
+    "url": "https://github.com/TokenRhythm"
+  }
+}
