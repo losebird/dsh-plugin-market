@@ -3,7 +3,7 @@
   "name": "Chat picker",
   "type": "bundle",
   "repo": "LCQixing/dsh-chat-picker",
-  "spec": "github:LCQixing/dsh-chat-picker",
+  "spec": "dsh-chat-picker",
   "description": "按轮勾选对话的问题与回复，复制、导出、转发，或生成局域网与公网分享链接。",
   "tags": ["chat", "export", "share", "session"],
   "category": "session",
