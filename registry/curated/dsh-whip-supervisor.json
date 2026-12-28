@@ -4,14 +4,20 @@
   "type": "bundle",
   "repo": "caseclose/dsh-whip-supervisor",
   "spec": "dsh-whip-supervisor",
-  "version": "0.2.0",
+  "version": "0.3.1",
   "author": {
     "name": "caseclose",
     "url": "https://github.com/caseclose"
   },
-  "description": "当主模型只思考、调工具而不输出用户可见正文时，由独立监工模型动态生成一句话中文催促并通过 agent.steer() 温和注入。",
-  "longDescription": "专为 DeepSeek Harness 设计的零运行时依赖宿主插件：给主模型配一位可配置的独立小模型监工，防止它陷入连续静默思考与工具调用而迟迟不给用户同步进展。\n\n- **双重触发**：连续 2 个工具步未输出可见正文时触发步级催促（步级冷却 30 秒），回合收尾（`agent/turn-stopping`）仍无文字时立即拦截兜底（不受步级冷却限制）\n- **独立监工模型**：通过官方 `ctx.llm.stream()` 调用任意已配置 provider/model（默认 `deepseek-account` / `deepseek-flash`，`reasoningEffort: off`），导出 Schemastery `Config` schema 支持在插件设置页直接修改\n- **长回合与 PTC 友好**：支持识别 `tool/ptc-dispatch-start` 真实子工具名；拆出连续无效催促熔断（默认 3 次，主模型开口即清零）与单轮硬上限（12 次），支持中途人类插话重置配额\n- **严格安全阀**：每轮独立 `AbortController` 并在 `turn/end` / 切轮 / `agent/disposed` 时立即中止防跨轮注入与内存累积；超时或失败自动回退静态文案，自动跳过 `subagent` / `side` 子会话\n- **即装即用**：原生 `package.json#dsh.bundle`（`cordis.patch.yml`），零运行时依赖，兼容 `dsh ^0.3.0-rc.2`，MIT 开源\n\n项目主页：https://caseclose.github.io/dsh-whip-supervisor/",
-  "tags": ["supervisor", "agent", "steer", "workflow", "nudge"],
+  "description": "主模型连续静默调用工具、用敷衍短句应付、陷入死循环，或在工具报错后草率收尾时，由独立监工模型生成上下文相关的中英双语催促，并通过 agent.steer() 以 notice 注入。",
+  "longDescription": "专为 DeepSeek Harness 设计的零运行时依赖宿主插件（v0.3.1）：给主模型配一位可配置的独立监工模型，防止它陷入连续静默思考与工具调用、用敷衍短句应付、原地死循环，或在工具报错后草率收尾。\n\n- **步数 + 耗时双重监视**：连续 silentStepsBeforeWhip（默认 2）个工具步没有实质可见正文时触发；单个慢工具完成后，若静默超过 silentMsBeforeWhip（默认 60 秒）也会触发（步级冷却 30 秒）\n- **反敷衍检测**：开启 ignoreFillerText 时，与工具调用一起出现的短过渡句（如 “Let me check.” / “让我看看”）不会清零静默计数\n- **死循环打断**：连续 doomLoopThreshold（默认 3）次重复相同非空参数的工具调用，或连续 3 次 tool/result 报错时，即使中间有文字也会注入纠偏 notice\n- **收尾双把关**：监听 agent/turn-stopping。末条 assistant 无实质文字时立即拦截；若末条有文字但本轮末次工具仍是未解决报错，且开启 verifyOnToolError，由监督模型判断是否已如实说明失败（PASS 放行，隐瞒或假完工则打回；监督异常时 fail-open）\n- **上下文快照、双语与人设**：contextAware: true 时向监督模型提供脱敏后的用户目标、工具目标、错误摘要与上一次催促；language: auto 自动匹配中/英文；人设可选 whip / pm / gentle / strict / custom。tieredEscalation: true 时第 1 次连续步级提醒走 0-token 本地模板\n- **独立监工模型**：通过官方 ctx.llm.stream() 调用已配置的 provider/model（默认 deepseek-account / deepseek-flash，reasoningEffort: off），导出 Schemastery Config，可在设置页或 cordis.patch.yml 修改\n- **兼容范围**：engines.dsh 为 >=0.3.0-rc.2 <0.5.0-0，已在 DSH 0.4.0-rc.1 与 0.3.x 验证；Node.js >=20。原生 package.json#dsh.bundle（cordis.patch.yml），零运行时依赖，MIT 开源\n\n项目主页：https://caseclose.github.io/dsh-whip-supervisor/",
+  "tags": [
+    "supervisor",
+    "agent",
+    "steer",
+    "workflow",
+    "nudge"
+  ],
   "category": "agent",
   "license": "MIT",
   "source": "curated",
