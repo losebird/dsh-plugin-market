@@ -1,0 +1,25 @@
+{
+  "id": "dsh-glass-glow",
+  "name": "Glass Glow · 液态玻璃",
+  "type": "bundle",
+  "package": "dsh-glass-glow",
+  "repo": "LingRan0317/dsh-glass-glow",
+  "spec": "https://github.com/LingRan0317/dsh-glass-glow/releases/download/v3.5.0/dsh-glass-glow-3.5.0.tgz",
+  "version": "v3.5.0",
+  "author": {
+    "name": "LingRan0317",
+    "url": "https://github.com/LingRan0317"
+  },
+  "description": "iOS 26 风格液态玻璃：白色细亮边 + 背景边缘折射（菜单/弹窗/头部/输入框/侧栏），通透浮层 + 按元素尺寸动态生成的折射贴图。",
+  "longDescription": "iOS 26 风格「液态玻璃」主题增强：在 DeepSeek Harness + Codex UI 的毛玻璃上叠加白色细亮边与背景边缘折射（refraction）。\n\n**特性**\n- 权限列表/菜单、确认弹窗：40px 向内折射（背景文字在边缘放大 + 弯折），34% / 48% 通透填充 + 6/8px 磨砂\n- 会话头部、输入卡片、侧栏：JS 按元素实际宽高动态生成圆角矩形 SDF 位移贴图（固定像素边带：16/30/26px），随尺寸变化重建\n- 白色 0.5px 细轮廓（24/38/58%），中性黑玻璃卡片（去蓝）\n- 窗口最小化/隐藏时自动暂停全部滤镜\n- 纯 CSS + 原生 Canvas/JS，无第三方依赖\n\n**安装后**：重启 DSH 即可看到效果；可在 `client.js` 调整折射强度、磨砂、边框亮度与浮层透明度。",
+  "tags": [
+    "ui",
+    "theme",
+    "glass",
+    "liquid-glass",
+    "refraction",
+    "glassmorphism"
+  ],
+  "category": "ui",
+  "license": "MIT"
+}
