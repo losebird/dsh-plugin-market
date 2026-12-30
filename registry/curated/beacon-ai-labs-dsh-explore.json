@@ -1,0 +1,25 @@
+{
+  "id": "beacon-ai-labs-dsh-explore",
+  "name": "DSH Explore",
+  "type": "bundle",
+  "repo": "beacon-ai-labs/dsh-explore",
+  "package": "@beacon-ai-labs/dsh-explore",
+  "spec": "@beacon-ai-labs/dsh-explore",
+  "description": "在对话里找创作灵感，到侧栏亲手试一试 3D 模型、小游戏和数据图表，再把喜欢的交互做进自己的作品。",
+  "longDescription": "想做一个能拆开看的 3D 模型？在 DeepSeek Harness 里搜「机械表」，打开 ctcrst 的[时计实验室](https://dshapp.ai/w/5eed1215-7367-5bcb-ada3-9a4fb832df0b?play=1)，把表冠转一圈，看看动力如何传到下一枚齿轮。也可以直接浏览[作品库](https://dshapp.ai/)。\n\n遇到支持「做同款」的作品，可以把想改的地方带进新对话。草稿附有作者和原作链接，确认后再发送。\n\n需要联网获取作品。[插件使用许可](https://github.com/beacon-ai-labs/dsh-explore/blob/main/LICENSE)仅适用于插件，各作品的权利归原作者。",
+  "tags": [
+    "创意编程",
+    "作品库",
+    "3d",
+    "数据可视化",
+    "互动网页",
+    "remix"
+  ],
+  "category": "ui",
+  "license": "LicenseRef-DSH-Explore",
+  "author": {
+    "name": "Beacon AI Labs",
+    "url": "https://github.com/beacon-ai-labs"
+  },
+  "source": "curated"
+}
