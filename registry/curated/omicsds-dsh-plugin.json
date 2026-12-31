@@ -1,0 +1,22 @@
+{
+  "id": "omicsds-dsh-plugin",
+  "name": "OmicsDS",
+  "type": "bundle",
+  "repo": "misteel/OmicsDS",
+  "spec": "omicsds-dsh-plugin",
+  "version": "1.1.1",
+  "description": "本地优先的组学数据资产管理插件：在 DSH 中浏览、编辑、下载与管理本地组学数据集库，并引导安装配套 CLI 与 Agent Skill。",
+  "category": "tools",
+  "tags": [
+    "omics",
+    "bioinformatics",
+    "data-management",
+    "local-first",
+    "datasets"
+  ],
+  "license": "GPL-3.0-or-later",
+  "author": {
+    "name": "misteel",
+    "url": "https://github.com/misteel"
+  }
+}
