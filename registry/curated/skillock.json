@@ -1,0 +1,30 @@
+{
+  "id": "skillock",
+  "name": "skillock",
+  "type": "pack",
+  "repo": "quantz8a/skillock",
+  "spec": "https://github.com/quantz8a/skillock/releases/download/dsh-pack-0.1.0/skillock-dsh-pack-0.1.0.zip",
+  "description": "检查 agent 技能集合的 token 预算、互相矛盾的指令、重名与 harness 版本钉，并自动修复 DeepSeek Harness 拒绝的 frontmatter",
+  "license": "MIT",
+  "author": {
+    "name": "quantz8a",
+    "url": "https://github.com/quantz8a"
+  },
+  "version": "0.1.0",
+  "tags": [
+    "技能检查",
+    "token 预算",
+    "冲突检测",
+    "锁文件",
+    "frontmatter",
+    "CLI"
+  ],
+  "category": "skills",
+  "contents": {
+    "skills": [
+      "skillock"
+    ],
+    "presets": []
+  },
+  "longDescription": "skillock 是 agent 技能集合的检查器。\n\n- `skillock check`：安装新技能或升级 harness 后报告启动 token 占用、会互相抢触发的技能、相反的指令、工具族冲突和互斥的 harness 版本钉。\n- `skillock fix`：修复 DeepSeek Harness 拒绝的 frontmatter 问题（`---` 前的 BOM 或空行、旧调用字段、未加引号的普通值）。\n- `skillock audit`：报告危险指令；`skillock lock` / `skillock optimize --lock` 写 `SKILLOCK.toml`。\n\n安装包内含技能本体与零依赖的 Python 版 CLI（需要 Python 3.9+），装好后无需再单独安装 skillock：`python3 ~/.agents/skills/skillock/scripts/run.py check .`。也支持 `npx skills add quantz8a/skillock -g -y` 以及 DSH 的 `.dsh/skills` / `~/.dsh/skills` 布局。\n\n仓库：https://github.com/quantz8a/skillock"
+}
