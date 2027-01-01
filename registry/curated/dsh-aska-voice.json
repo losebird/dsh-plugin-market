@@ -1,0 +1,22 @@
+{
+  "id": "dsh-aska-voice",
+  "name": "DSH Voice 本地语音扩展",
+  "type": "bundle",
+  "repo": "xulu-xurui/dsh-aska-voice",
+  "spec": "https://github.com/xulu-xurui/dsh-aska-voice/releases/download/v2.3.0/dsh-aska-voice-2.3.0.tgz",
+  "description": "为 Windows 版 DSH Web 添加回复朗读、中文听写和连续对话。支持中译日、Windows 系统语音、GPT-SoVITS v2 和 ASKA。",
+  "longDescription": "在对话中点「朗读」收听单条回复，也可以自动朗读新回答。支持保留中文原文并用日语朗读。听写默认写入草稿，连续对话会自动发送转写内容，可能触发 DSH 工具调用与模型费用。\n\n**环境**　Windows x64，已测 DSH Web 0.2.1-rc.5。系统语音可直接使用。打开「运行环境」可关联已有组件，或在主机确认后按需下载 Python、推理依赖与公共模型。\n\n**声线**　可导入可信的 GPT-SoVITS 普通 v2 配套权重与参考录音，也能使用自备 ASKA 及兼容 LoRA。插件不附带角色模型和音频样本。",
+  "tags": [
+    "语音朗读",
+    "中文听写",
+    "中译日",
+    "GPT-SoVITS",
+    "Windows"
+  ],
+  "category": "ui",
+  "license": "GPL-3.0-only",
+  "author": {
+    "name": "xulu-xurui",
+    "url": "https://github.com/xulu-xurui"
+  }
+}
