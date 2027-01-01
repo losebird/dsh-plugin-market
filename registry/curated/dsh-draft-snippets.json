@@ -1,0 +1,29 @@
+{
+    "id":  "dsh-draft-snippets",
+    "name":  "Draft Snippets · 跳格指令胶囊",
+    "type":  "bundle",
+    "repo":  "jhlbzl/dsh-draft-snippets",
+    "spec":  "@jamesdasd/dsh-draft-snippets",
+    "version":  "v0.1.0",
+    "description":  "零 Token 的内联提示词片段胶囊：在 DSH 输入框用 Alt+K 或 // 唤起，按 Tab / Shift+Tab 像 VS Code 片段一样跳格填写，并支持自定义模板导入导出。",
+    "longDescription":  "DSH Draft Snippets（跳格指令胶囊）是面向 DeepSeek Harness 的零 Token、纯前端输入框结构化指令插件。\n\n- 按 `Alt + K` 或在输入框行首/空格后输入 `//` 唤起提示词骨架选择器；\n- 插入后自动高亮 `{{1:槽位说明}}`，用 `Tab` / `Shift + Tab` 在各槽位间跳格填写，保留原生 `Ctrl+Z` 撤回；\n- 草稿仍有未填槽位时，首次 `Enter` 会高亮定位漏填项，4 秒内再次 `Enter` 可强制发送；\n- 内置 5 套中英双语模板，支持自定义模板及 JSON 导入导出，可直接导入 Prompt Mirror 生成的指令胶囊；\n- 0 网络请求、0 Token 消耗，与 Prompt Tab 的幽灵字补全互不冲突。\n\n已发布 npm 包 `@jamesdasd/dsh-draft-snippets@0.1.0`，详见 [项目主页](https://github.com/jhlbzl/dsh-draft-snippets#readme)。",
+    "category":  "ui",
+    "tags":  [
+                 "prompt",
+                 "snippets",
+                 "tabstop",
+                 "composer",
+                 "productivity",
+                 "ui"
+             ],
+    "license":  "MIT",
+    "author":  {
+                   "name":  "jhlbzl",
+                   "url":  "https://github.com/jhlbzl"
+               },
+    "install":  {
+                    "method":  "dsh-plugin-add",
+                    "source":  "curated"
+                },
+    "source":  "curated"
+}
