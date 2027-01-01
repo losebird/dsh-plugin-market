@@ -1,0 +1,29 @@
+{
+    "id":  "dsh-prompt-mirror",
+    "name":  "Prompt Mirror · 提问复盘镜",
+    "type":  "bundle",
+    "repo":  "jhlbzl/dsh-prompt-mirror",
+    "spec":  "@jamesdasd/dsh-prompt-mirror",
+    "version":  "v0.1.0",
+    "description":  "按需复盘当前会话的提问返工点：定位纠偏轮次、对比原句与一步到位改写，并导出兼容 Draft Snippets 的指令胶囊。",
+    "longDescription":  "DSH Prompt Mirror（提问复盘镜）是面向 DeepSeek Harness 的事后提问复盘与返工归因诊断插件。\n\n- 按 `Alt + M` 或点击输入框左上角的「复盘」微胶囊，按需诊断当前会话中的折返点与首轮 Prompt 漏掉的隐含约束；\n- 给出「原句 vs 一步到位改写版」对比，并可一键导出兼容 Draft Snippets 的跳格胶囊模板；\n- 支持为复盘独立绑定低价快速模型，自动保留首轮指令与纠偏轮次并剥离隐藏思维链与超大载荷；\n- 本地仅保存 6 类标准缺口枚举的匿名整数计数，不落盘任何聊天原文、Prompt 文本、文件路径或会话 ID；\n- 平时 0 后台消耗，仅在主动触发时发起一次请求。\n\n已发布 npm 包 `@jamesdasd/dsh-prompt-mirror@0.1.0`，详见 [项目主页](https://github.com/jhlbzl/dsh-prompt-mirror#readme)。",
+    "category":  "ui",
+    "tags":  [
+                 "prompt",
+                 "retrospective",
+                 "audit",
+                 "productivity",
+                 "diagnosis",
+                 "ui"
+             ],
+    "license":  "MIT",
+    "author":  {
+                   "name":  "jhlbzl",
+                   "url":  "https://github.com/jhlbzl"
+               },
+    "install":  {
+                    "method":  "dsh-plugin-add",
+                    "source":  "curated"
+                },
+    "source":  "curated"
+}
