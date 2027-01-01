@@ -4,14 +4,20 @@
   "type": "bundle",
   "repo": "caseclose/dsh-whip-supervisor",
   "spec": "dsh-whip-supervisor",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "author": {
     "name": "caseclose",
     "url": "https://github.com/caseclose"
   },
-  "description": "当主模型只思考、调工具而不输出用户可见正文时，由独立监工模型动态生成一句话中文催促并通过 agent.steer() 温和注入。",
-  "longDescription": "专为 DeepSeek Harness 设计的零运行时依赖宿主插件：给主模型配一位可配置的独立小模型监工，防止它陷入连续静默思考与工具调用而迟迟不给用户同步进展。\n\n- **双重触发**：连续 2 个工具步未输出可见正文时触发步级催促（步级冷却 30 秒），回合收尾（`agent/turn-stopping`）仍无文字时立即拦截兜底（不受步级冷却限制）\n- **独立监工模型**：通过官方 `ctx.llm.stream()` 调用任意已配置 provider/model（默认 `deepseek-account` / `deepseek-flash`，`reasoningEffort: off`），导出 Schemastery `Config` schema 支持在插件设置页直接修改\n- **长回合与 PTC 友好**：支持识别 `tool/ptc-dispatch-start` 真实子工具名；拆出连续无效催促熔断（默认 3 次，主模型开口即清零）与单轮硬上限（12 次），支持中途人类插话重置配额\n- **严格安全阀**：每轮独立 `AbortController` 并在 `turn/end` / 切轮 / `agent/disposed` 时立即中止防跨轮注入与内存累积；超时或失败自动回退静态文案，自动跳过 `subagent` / `side` 子会话\n- **即装即用**：原生 `package.json#dsh.bundle`（`cordis.patch.yml`），零运行时依赖，兼容 `dsh ^0.3.0-rc.2`，MIT 开源\n\n项目主页：https://caseclose.github.io/dsh-whip-supervisor/",
-  "tags": ["supervisor", "agent", "steer", "workflow", "nudge"],
+  "description": "运行时监工插件：检测静默工具调用、敷衍短句和死循环，收尾前核对目标与验收条件，督导子代理与委派任务；支持熔断告警、可选暂停询问用户，以及 localRuleMode 0-token 纯本地规则模式。",
+  "longDescription": "专为 DeepSeek Harness 设计的零运行时依赖宿主插件（v0.4.0）：默认给主模型配一位可配置的独立监工模型，也可切换为不调用监督 LLM 的纯本地规则模式，防止主模型陷入连续静默思考与工具调用、用敷衍短句应付、原地死循环，或在工具报错后草率收尾。\n\n- **步数 + 耗时双重监视**：连续 silentStepsBeforeWhip（默认 2）个工具步没有实质可见正文时触发；单个慢工具完成后，若静默超过 silentMsBeforeWhip（默认 60 秒）也会触发（步级冷却 30 秒）\n- **反敷衍检测**：开启 ignoreFillerText 时，与工具调用一起出现的短过渡句（如 “Let me check.” / “让我看看”）不会清零静默计数\n- **死循环打断**：连续 doomLoopThreshold（默认 3）次重复相同非空参数的工具调用，或连续 3 次 tool/result 报错时，即使中间有文字也会注入纠偏 notice\n- **收尾双把关**：监听 agent/turn-stopping。末条 assistant 无实质文字时立即拦截；若末条有文字但本轮末次工具仍是未解决报错，且开启 verifyOnToolError，由监督模型判断是否已如实说明失败（PASS 放行，隐瞒或假完工则打回；监督异常时 fail-open）\n- **上下文快照、双语与人设**：contextAware: true 时向监督模型提供脱敏后的用户目标、工具目标、错误摘要与上一次催促；language: auto 自动匹配中/英文；人设可选 whip / pm / gentle / strict / custom。tieredEscalation: true 时第 1 次连续步级提醒走 0-token 本地模板\n- **独立监工模型**：通过官方 ctx.llm.stream() 调用已配置的 provider/model（默认 deepseek-account / deepseek-flash，reasoningEffort: off），导出 Schemastery Config，可在设置页或 cordis.patch.yml 修改\n- **目标/验收收尾核对（v0.4.0 新增）**：verifyGoalOnTurnEnd（默认开启）在收尾前对照用户目标、goal/change / todo/write、配置的 acceptanceCriteria 与验收清单检查，拦截过早宣称“全部完成”的情况\n- **熔断告警（v0.4.0 新增）**：连续催促无效或触发死循环熔断时，alertUserOnGiveUp（默认开启）派发 whip-supervisor/alert 告警事件、记录警告，并注入上下文提醒到会话；该提醒尽最大努力在下一次 pre-step 生效，不会唤醒空闲会话\n- **死循环可选暂停询问用户（v0.4.0 新增）**：loopEscalation: \"ask-user\" 时，检测到死循环会暂停并通过 ctx.userQuestions.ask() 请用户决定下一步；不可用时回退到默认的 steer 纠偏\n- **子代理与委派任务督导（v0.4.0 增强）**：开启 watchSubagents（默认关闭）后可拦截子代理静默收尾，要求其向父代理汇报结果或阻塞问题；watchDelegatedWork（默认开启）跟踪未完成的子代理、后台任务与团队委派任务，父代理收尾时提示未完成项\n- **0-token 纯本地规则模式（v0.4.0 新增）**：独立配置项 localRuleMode: true，全程不调用监督 LLM，所有检测与催促均使用本地规则和模板\n- **兼容范围**：engines.dsh 为 >=0.3.0-rc.2 <0.5.0-0，已验证支持 DSH 0.4.0-rc.2 / 0.4.1-alpha.1；Node.js >=20。安装命令：dsh plugin --profile web add dsh-whip-supervisor。原生 package.json#dsh.bundle（cordis.patch.yml），零运行时依赖，MIT 开源\n\n项目主页：https://caseclose.github.io/dsh-whip-supervisor/",
+  "tags": [
+    "supervisor",
+    "agent",
+    "steer",
+    "workflow",
+    "nudge"
+  ],
   "category": "agent",
   "license": "MIT",
   "source": "curated",
