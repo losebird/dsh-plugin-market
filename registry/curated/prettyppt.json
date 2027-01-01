@@ -1,0 +1,21 @@
+{
+  "id": "prettyppt",
+  "name": "PrettyPPT · 原生可编辑 PPT 引擎与制作流程",
+  "type": "bundle",
+  "repo": "Ainski/dsh-prettyppt",
+  "spec": "https://github.com/Ainski/dsh-prettyppt/releases/download/v0.4.9/dsh-prettyppt-0.4.9.tgz",
+  "version": "0.4.9",
+  "description": "用内容 JSON + 39 套视觉套件 + scene 几何 DSL 生成原生可编辑 PPTX；S0–S5 制作流程（分节规划→整册总谱→逐页主题脉络→组件选型→精美制作→去AI味/留白→多页审稿）、QA/token/空白检测、渲染看图迭代与 DSH skill。",
+  "longDescription": "PrettyPPT 是 DeepSeek Harness（DSH）的 PPT 引擎 + skill bundle：把内容做成原生可编辑、逐页可回归、整册有节奏的 PPTX。\n\n**核心能力**：39 个视觉套件（cards/kpi/architecture/bracket/cycle/hub/venn/funnel/tree/timeline/roadmap/compare/matrix/table/editorial/quote/scene 等）+ `scene` 几何 DSL（JSON 描述几何、原生形状、非截图）；StyleProfile（主题色/字/字阶/栅格）与 token/字体匹配门禁。\n\n**制作流程 S0–S5**：S0 分节规划 → S0.5 整册视觉总谱（叙事节拍/视觉母题/明暗节奏/密度曲线/页面原型/组件调色板/跨页呼应/多页审稿）→ S1 逐页主题发展脉络 + 必要内容（主题判断→脉络链→必要内容+来源→删除清单→落点）→ S1.5 看组件图鉴 + 按脉络选组件（组件优先、主题库可选、少圆角文本框、闭环/协同用 cycle/hub/venn/环形 scene）→ S2 风格 token（可选主题库）→ S3 精美制作 → S4 去 AI 味/留白/字数 → S5 单页 + 多页审稿（QA --strict / blank / token / render + read_image / 缩略图 strip）。\n\n**密度范式（0.4.7）**：内容页高密度（70–90%），封面/标题/slogan/金句/章节/收尾低密度（30–55%）；该留白就留白、该填满就填满；高密度≠拥挤。\n\n**质量门**：`qa --strict`（8 类几何/文本问题）、`blank`（文本空行/版面大空/空壳框）、`token_match`（palette/used/fonts/margin）、`render` 预览 + `read_image` 目检、`lift` 可编辑性检查。\n\n**示例**：`examples/shape-demo`（3 页 scene）、`examples/newyear-2027-v4`（9 页/8 族）、`examples/newyear-2027-v5`（11 页/9 组件族/2 处圆形循环/圆角文本框 0/高密度内容页+低密度首尾；含 `deck-score.md`/`thread.md`/`component-notes.md`/`kit-plan.md`/`deck-review.md`）。\n\n**安装**：`git clone https://github.com/Ainski/dsh-prettyppt.git` 后在 DSH 中安装 `<repo>/dsh-prettyppt`（或 Release 附件 `dsh-prettyppt-0.4.9.tgz`）；安装后新开会话/重载，skill 目录出现 `prettyppt`。详见 `dsh-prettyppt/INSTALL.md`、`README.md`。\n\n**许可**：MIT（Copyright 2026 Ainski）；第三方图标 Lucide ISC + Tabler MIT；字体不随仓库分发；示例中引用的公开推文/贺词内容仅作演示、版权归原作者，非官方发布。",
+  "category": "skills",
+  "license": "MIT",
+  "author": {
+    "name": "Ainski",
+    "url": "https://github.com/Ainski"
+  },
+  "tags": ["ppt", "pptx", "slides", "presentation", "design", "skills"],
+  "source": "curated",
+  "install": {
+    "method": "dsh-plugin-add"
+  }
+}
